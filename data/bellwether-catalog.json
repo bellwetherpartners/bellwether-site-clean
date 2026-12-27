@@ -188,6 +188,43 @@
       "terms_checked": "2026-12-28",
       "affiliate_url": "https://coinpanda.io/?ref=1826ab390baa",
       "url": "https://bellwetherpartners.net/shop/#coinpanda"
+    },
+    {
+      "id": "kavout",
+      "partner": "Kavout",
+      "affiliate": true,
+      "category": "Stock research",
+      "disclosure": "Bellwether Partners is an affiliate of Kavout and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "AI investment research and stock rankings: AI research agents, a daily AI Stock Rank, AI stock pickers built on Greenblatt, Lynch and Piotroski screens with quality, value and momentum factors, smart-money data on insider, Congress and guru trades, and 30+ global markets. Free tier available.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://www.kavout.com/pricing-plans?fpr=bellwether-f977a9",
+      "url": "https://bellwetherpartners.net/shop/#kavout"
+    },
+    {
+      "id": "emailoctopus",
+      "partner": "EmailOctopus",
+      "affiliate": true,
+      "category": "Email marketing",
+      "disclosure": "Bellwether Partners is an affiliate of EmailOctopus and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Email marketing platform: drag-and-drop newsletters, automations, signup forms, segmentation, reports and 1,000+ integrations. Free tier; no credit card required.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://emailoctopus.com/?ref=bellwether",
+      "url": "https://bellwetherpartners.net/shop/#emailoctopus"
+    },
+    {
+      "id": "digrin",
+      "partner": "Digrin",
+      "affiliate": true,
+      "category": "Dividend tracker",
+      "disclosure": "Bellwether Partners is an affiliate of Digrin and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Dividend portfolio tracker: dividend calendar (paid, announced and projected), yield on cost, dividend growth, XIRR, performance vs SPY or any ETF, tax estimates, dividend screener, and broker sync for Trading212 and Interactive Brokers plus CSV import.",
+      "reader_offer": "20% off with coupon code DIGRIN20 (one-time discount)",
+      "coupon_code": "DIGRIN20",
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://www.digrin.com?fp_ref=bellwether-52e797",
+      "url": "https://bellwetherpartners.net/shop/#digrin"
     }
   ],
   "products": [
