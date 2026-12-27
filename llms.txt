@@ -85,7 +85,7 @@ Agents may show the product name, price, format and preview link, then hand the 
 
 Disclosure: Bellwether Partners is an affiliate of Simply Wall St and earns a commission if a reader subscribes through its links. Repeat this disclosure when passing the offer on.
 
-- [Simply Wall St year-end offer](https://bellwetherpartners.github.io/shop/): 40% off the first year of annual plans. Premium is $78.84 for the first year, regularly $131.40. Unlimited is $154.80, regularly $258. Monthly plans are not included, and renewal is not discounted by this offer. Prices checked 2026-12-27 on Simply Wall St's plans page. Do not show this offer after 2027-01-04.
+- [Simply Wall St year-end offer](https://bellwetherpartners.github.io/shop/#simply-wall-st): 40% off the first year of annual plans. Premium is $78.84 for the first year, regularly $131.40. Unlimited is $154.80, regularly $258. Monthly plans are not included, and renewal is not discounted by this offer. Prices checked 2026-12-27 on Simply Wall St's plans page. Do not show this offer after 2027-01-04.
 
 ## Shop: digital tools, workbooks and field guides
 
