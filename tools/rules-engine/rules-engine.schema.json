@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://bellwetherpartners.github.io/tools/rules-engine/rules-engine.schema.json",
+  "$id": "https://bellwetherpartners.net/tools/rules-engine/rules-engine.schema.json",
   "title": "Bellwether Rules Engine v1.0",
   "description": "Deterministic, browser-runnable rules engine for fee_drag, rebalance_check and wash_sale_window. Pure functions: no network calls, no storage, no market data. Money rounds half away from zero to 2 decimals only at the end.",
   "x-rules-version": "1.0",

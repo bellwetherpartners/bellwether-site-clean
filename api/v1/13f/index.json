@@ -2,7 +2,7 @@
   "schema": "bellwether.13f.index/1.0",
   "api": "Bellwether Partners — static 13F data API",
   "api_version": "v1",
-  "base_url": "https://bellwetherpartners.github.io/api/v1/13f/",
+  "base_url": "https://bellwetherpartners.net/api/v1/13f/",
   "updated": "2026-12-26",
   "period": "2026-09-30",
   "quarter": "2026 Q3",
@@ -10,7 +10,7 @@
   "publisher": {
     "name": "Bellwether Partners",
     "location": "New York, New York",
-    "url": "https://bellwetherpartners.github.io/",
+    "url": "https://bellwetherpartners.net/",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Bellwether Partners, New York, New York",
@@ -33,7 +33,7 @@
       "accession": "0001193125-26-463399",
       "period": "2026-09-30",
       "filed": "2026-11-16",
-      "url": "https://bellwetherpartners.github.io/api/v1/13f/berkshire-2026-q3.json",
+      "url": "https://bellwetherpartners.net/api/v1/13f/berkshire-2026-q3.json",
       "total_value_usd": 304196581325,
       "top5_pct": 71.54,
       "summary": "Berkshire Hathaway 13F-HR holdings at 2026-09-30: $304.2B reported value across 27 issuers; the top 5 holdings are 71.54% of the reported book."
@@ -55,7 +55,7 @@
       "top10_pct": 91.8,
       "positions": "27 issuers",
       "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html",
-      "detail_url": "https://bellwetherpartners.github.io/api/v1/13f/berkshire-2026-q3.json"
+      "detail_url": "https://bellwetherpartners.net/api/v1/13f/berkshire-2026-q3.json"
     },
     {
       "key": "appaloosa",

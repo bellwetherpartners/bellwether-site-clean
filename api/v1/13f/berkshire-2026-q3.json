@@ -2,7 +2,7 @@
   "schema": "bellwether.13f.filing/1.0",
   "api_version": "v1",
   "id": "berkshire-2026-q3",
-  "canonical_url": "https://bellwetherpartners.github.io/api/v1/13f/berkshire-2026-q3.json",
+  "canonical_url": "https://bellwetherpartners.net/api/v1/13f/berkshire-2026-q3.json",
   "as_of": "2026-09-30",
   "quarter": "2026 Q3",
   "filed": "2026-11-16",
@@ -171,7 +171,7 @@
   "publisher": {
     "name": "Bellwether Partners",
     "location": "New York, New York",
-    "url": "https://bellwetherpartners.github.io/",
+    "url": "https://bellwetherpartners.net/",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Bellwether Partners, New York, New York",
