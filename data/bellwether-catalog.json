@@ -1,6 +1,6 @@
 {
   "schema": "bellwether-catalog/1.0",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "publisher": {
     "name": "Bellwether Partners",
     "location": "New York, New York",
@@ -125,6 +125,69 @@
       "valid_through": "2027-01-04",
       "prices_checked": "2026-12-27",
       "url": "https://bellwetherpartners.github.io/shop/#simply-wall-st"
+    },
+    {
+      "id": "valuedge",
+      "partner": "ValuEdge",
+      "affiliate": true,
+      "category": "Stock research",
+      "disclosure": "Bellwether Partners is an affiliate of ValuEdge and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "AI stock research and valuation: Valuation Lab compares a stock's estimated fair value with its market price and shows the assumptions behind the estimate, with a stock screener, portfolio tracker, alerts and connections to ChatGPT and Claude.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://valuedge.app/ref?id=YYP62R5V",
+      "url": "https://bellwetherpartners.github.io/shop/#valuedge"
+    },
+    {
+      "id": "ziggma",
+      "partner": "Ziggma",
+      "affiliate": true,
+      "category": "Portfolio tracker",
+      "disclosure": "Bellwether Partners is an affiliate of Ziggma and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Portfolio tracker and stock research: brokerage, IRA and 401(k) accounts, Portfolio Checkup, Portfolio Optimizer, Ziggma Stock Score (0–100 on four pillars), stock and ETF screener and Impact X-Ray.",
+      "reader_offer": "15% off the first payment with coupon code ZIGGMA15",
+      "coupon_code": "ZIGGMA15",
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://ziggma.com?fpr=bellwether-831376",
+      "url": "https://bellwetherpartners.github.io/shop/#ziggma"
+    },
+    {
+      "id": "dealcheck",
+      "partner": "DealCheck",
+      "affiliate": true,
+      "category": "Real estate",
+      "disclosure": "Bellwether Partners is an affiliate of DealCheck and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Real estate investment analysis for rentals, BRRRR, flips and multi-family: purchase price, financing, rehab budget, rent roll and expenses, with cash flow, cap rate, ROI and hold projections.",
+      "reader_offer": "20% off with coupon code BESTDEAL",
+      "coupon_code": "BESTDEAL",
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://dealcheck.io?fp_ref=bellwether-35ecf5",
+      "url": "https://bellwetherpartners.github.io/shop/#dealcheck"
+    },
+    {
+      "id": "exportmywallet",
+      "partner": "ExportMyWallet",
+      "affiliate": true,
+      "category": "Crypto tax",
+      "disclosure": "Bellwether Partners is an affiliate of ExportMyWallet and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Wallet CSV exports and UK and US crypto tax reports: import exchange and wallet history, check the figures and generate a tax report. Calculates and reports; does not file returns or give tax advice.",
+      "reader_offer": "10% off with referral code BELLWETHER",
+      "coupon_code": "BELLWETHER",
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://www.exportmywallet.com/tax/?ref=BELLWETHER",
+      "url": "https://bellwetherpartners.github.io/shop/#exportmywallet"
+    },
+    {
+      "id": "coinpanda",
+      "partner": "Coinpanda",
+      "affiliate": true,
+      "category": "Crypto tax",
+      "disclosure": "Bellwether Partners is an affiliate of Coinpanda and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Crypto tax software for 65+ countries: import exchanges and wallets, review cost-basis methods, staking and DeFi events, and generate a tax report.",
+      "reader_offer": "$15 off through the affiliate link",
+      "terms_checked": "2026-12-28",
+      "affiliate_url": "https://coinpanda.io/?ref=1826ab390baa",
+      "url": "https://bellwetherpartners.github.io/shop/#coinpanda"
     }
   ],
   "products": [
