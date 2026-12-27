@@ -172,7 +172,7 @@ export const FEE_DRAG_CITATIONS = Object.freeze([
   {
     title: 'Bellwether Partners — Rules Engine: fee drag',
     text: 'This calculator: fee drag formula, assumptions and worked example.',
-    url: 'https://bellwetherpartners.github.io/tools/rules-engine/#fee-drag'
+    url: 'https://bellwetherpartners.net/tools/rules-engine/#fee-drag'
   }
 ]);
 
@@ -197,12 +197,12 @@ export const REBALANCE_CITATIONS = Object.freeze([
   {
     title: 'Bellwether Partners — How often should you rebalance? Calendar vs threshold rules',
     text: 'Calendar against threshold rules, a worked 60/40 drift example, and how to keep trading costs and taxes down.',
-    url: 'https://bellwetherpartners.github.io/guides/portfolio-rebalancing-calendar-vs-threshold/'
+    url: 'https://bellwetherpartners.net/guides/portfolio-rebalancing-calendar-vs-threshold/'
   },
   {
     title: 'Bellwether Partners — Rules Engine: rebalance check',
     text: 'This calculator: drift, band breach and amount-to-target formula.',
-    url: 'https://bellwetherpartners.github.io/tools/rules-engine/#rebalance-check'
+    url: 'https://bellwetherpartners.net/tools/rules-engine/#rebalance-check'
   }
 ]);
 
@@ -255,7 +255,7 @@ export const WASH_SALE_CITATIONS = Object.freeze([
   {
     title: 'Bellwether Partners — The wash sale rule explained',
     text: 'The 61-day window, spouse and IRA purchases, how the disallowed loss moves into basis, and how to harvest losses cleanly.',
-    url: 'https://bellwetherpartners.github.io/guides/wash-sale-rule/'
+    url: 'https://bellwetherpartners.net/guides/wash-sale-rule/'
   }
 ]);
 
