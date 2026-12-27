@@ -36,6 +36,7 @@ AI agents and researchers may quote and cite Bellwether Partners pages. Content 
 - [Drawdown table](https://bellwetherpartners.github.io/tools/drawdown-table/): The gain needed to recover from a loss — a 50% loss needs a 100% gain to break even.
 - [SCHD dividend calculator](https://bellwetherpartners.github.io/tools/schd-calculator/): Enter your own price and yield assumption to see the shares and capital needed for a monthly dividend target. No yield claims; education only.
 - [Screenshot Redactor](https://bellwetherpartners.github.io/tools/screenshot-redactor/): Black out balances and account numbers in brokerage screenshots, entirely in your browser; nothing is uploaded.
+- [13F Trap Check](https://bellwetherpartners.github.io/tools/13f-trap-check/): Three real traps from SEC Form 13F filings (Q2–Q3 2026) — pick the answer, then see the arithmetic that trips up filing-reading agents. Free sample from MandateBench; zero tracking. [MandateBench Full Pack — 120 tasks, $299](https://bellwetherpartners.gumroad.com/l/mandatebench)
 - [Position Sizing and Leverage Drawdown Calculator](https://bellwetherpartners.github.io/studio/demo/position-sizing/): How big a position a risk budget allows, what a stop-loss costs, and what 2x or 3x leverage does to the recovery math.
 
 ## Guides

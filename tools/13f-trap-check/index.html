@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="color-scheme" content="light">
+<title>13F Trap Check: three real SEC Form 13F filing traps | Bellwether Partners</title>
+<meta name="description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic that trips up filing-reading agents. Free, no sign-up, zero tracking.">
+<link rel="canonical" href="https://bellwetherpartners.github.io/tools/13f-trap-check/">
+<meta property="og:title" content="13F Trap Check: three real SEC Form 13F filing traps | Bellwether Partners">
+<meta property="og:description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic that trips up filing-reading agents.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bellwetherpartners.github.io/tools/13f-trap-check/">
+<meta property="og:image" content="https://bellwetherpartners.github.io/og.png">
+<meta property="og:site_name" content="Bellwether Partners">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Bellwether_Ptnr">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0D12'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' fill='%23C8A85E'%3E13F%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#0A0D12;
+  --navy-2:#141A24;
+  --gold:#C8A85E;
+  --gold-soft:rgba(200,168,94,.45);
+  --ivory:#F8F5EE;
+  --paper:#FFFDF8;
+  --ink:#1A2233;
+  --mute:#5D6676;
+  --line:#E3DCCD;
+  --sunk:#F1EDE3;
+  --ok:#1B7A52;
+  --bad:#A23B2A;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+[hidden]{display:none!important}
+
+/* top bar + hero (Navy #0A0D12 / Gold #C8A85E) */
+.topbar{background:var(--navy);color:var(--gold);font:600 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:13px;padding-bottom:13px}
+.topbar a{color:var(--gold);text-decoration:none}
+.topbar a:hover{text-decoration:underline}
+header.hero{background:var(--navy);color:var(--ivory);padding:30px 0 40px;border-bottom:3px solid var(--gold)}
+.kicker{display:block;font:600 11px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1{font:800 clamp(42px,9vw,78px)/0.94 var(--sans);letter-spacing:-.025em;margin:14px 0 14px;color:var(--ivory)}
+.hero p{color:#C9C3B4;font-size:18px;line-height:1.55;max-width:640px;margin:0 0 20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--gold-soft);color:var(--gold);font:600 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:8px 10px}
+.trust{margin:16px 0 0;font:500 12px/1.5 var(--mono);color:#98A1B2;letter-spacing:.02em}
+
+main{padding-bottom:10px}
+.intro{padding:26px 0 4px}
+.intro p{margin:0 0 10px;font-size:16.5px;line-height:1.6}
+.intro .muted{font-size:13px;color:var(--mute);margin:0}
+.primer{margin:16px 0 0;border:1px solid var(--line);border-top:2px solid var(--gold);background:var(--paper);padding:0}
+.primer summary{cursor:pointer;list-style:none;padding:12px 16px;font:700 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--navy)}
+.primer summary::-webkit-details-marker{display:none}
+.primer summary::before{content:"+ ";color:var(--gold)}
+.primer[open] summary::before{content:"- "}
+.primer ul{margin:0;padding:2px 20px 14px 34px;font-size:15px;line-height:1.55}
+.primer li{margin:6px 0}
+
+/* score bar */
+.scorebar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 0;margin:18px 0 0}
+.sb-k{font:700 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.dots{display:inline-flex;gap:5px}
+.dots i{display:block;width:22px;height:6px;background:var(--line)}
+.dots i.d-ok{background:var(--ok)}
+.dots i.d-bad{background:var(--bad)}
+.sb-v{font:600 12.5px/1.3 var(--mono);color:var(--navy);margin-left:auto}
+
+/* trap card */
+.trap{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);padding:22px 24px 24px;margin:20px 0 0}
+.trap-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tno{font:700 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:6px 9px}
+.ttag{font:600 10.5px/1 var(--mono);letter-spacing:.06em;color:var(--mute);border:1px solid var(--line);padding:5px 8px}
+.ttag-d{color:var(--bad);border-color:#DFC6BD}
+.trap h2{font:800 clamp(23px,3.6vw,31px)/1.1 var(--sans);letter-spacing:-.015em;color:var(--navy);margin:14px 0 4px}
+.filer{font:500 11px/1.6 var(--mono);letter-spacing:.02em;color:var(--mute);margin:0 0 14px;word-break:break-word}
+
+.exhibit{background:var(--sunk);border-left:3px solid var(--gold);padding:13px 16px 12px;margin:0 0 18px}
+.ex-k{display:block;font:700 10.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8A6D3B;margin-bottom:8px}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px 18px;margin:0}
+.ex-grid div{border-top:1px solid #DED6C4;padding-top:6px}
+.ex-grid dt{font:500 10.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.ex-grid dd{margin:2px 0 0;font:700 17px/1.3 var(--mono);color:var(--navy);letter-spacing:-.01em}
+.ex-tbl{width:100%;border-collapse:collapse;font:500 13.5px/1.4 var(--mono);margin:0}
+.ex-tbl th,.ex-tbl td{text-align:right;padding:6px 4px;border-bottom:1px solid #DED6C4}
+.ex-tbl th[scope="row"],.ex-tbl thead th:first-child{text-align:left;color:var(--mute);font-weight:600}
+.ex-tbl thead th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);vertical-align:bottom}
+.ex-tbl thead th span{display:block;font-weight:500;font-size:10px;color:var(--mute);letter-spacing:.02em;text-transform:none}
+.ex-tbl td{color:var(--navy);font-weight:700}
+.ex-tbl tbody tr:last-child th,.ex-tbl tbody tr:last-child td{border-bottom:0}
+.ex-note{margin:9px 0 0;font-size:13.5px;line-height:1.5;color:var(--mute)}
+
+.qtext{margin:0 0 12px;font-size:17px;line-height:1.55}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px;align-items:center;border:1px solid var(--line);background:#fff;padding:11px 14px;margin:0;cursor:pointer;transition:border-color .12s,background .12s}
+.opt:hover{border-color:var(--gold)}
+.opt input{position:absolute;width:1px;height:1px;opacity:0;margin:0;pointer-events:none}
+.opt:focus-within{outline:2px solid var(--gold);outline-offset:2px}
+.opt .ok-k{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid var(--line);background:var(--sunk);font:700 13px/1 var(--mono);color:var(--navy)}
+.opt .ok-t{font:700 16px/1.35 var(--mono);color:var(--navy);letter-spacing:-.01em}
+.opt .fb{display:none;grid-column:1/-1;font-size:13.5px;line-height:1.5;color:var(--mute);margin:4px 0 0}
+.opt input:checked ~ .ok-k{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.opt input:checked ~ .ok-t{color:var(--navy)}
+.opt:has(input:checked){border-color:var(--navy);background:#FFFBF0}
+.opt.is-correct{border-color:var(--ok);background:#EFF7F1}
+.opt.is-correct .ok-k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.is-wrong{border-color:var(--bad);background:#FAF0EC}
+.opt.is-wrong .ok-k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.is-correct .fb,.opt.is-wrong .fb{display:block}
+.opt.is-correct .fb{color:#165B3E}
+.opt.is-wrong .fb{color:#7C2C20}
+.trap.done .opt{cursor:default}
+.trap.done .opt:hover{border-color:var(--line)}
+
+.act{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 0}
+.btn-check{appearance:none;border:1px solid var(--gold);background:var(--gold);color:var(--navy);font:700 12.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
+.btn-check:hover:not(:disabled){background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.btn-check:disabled{opacity:.55;cursor:not-allowed}
+.trap.done .btn-check:disabled{opacity:1;background:var(--sunk);border-color:var(--line);color:var(--navy);cursor:default}
+.hint{font-size:12.5px;color:var(--mute)}
+
+.reveal{margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
+.verdict{margin:0 0 10px;font:700 14px/1.45 var(--sans)}
+.v-ok{color:var(--ok)}
+.v-bad{color:var(--bad)}
+.arith{background:var(--navy);color:var(--ivory);padding:13px 16px 12px}
+.arith .k{display:block;font:700 10.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.arith p{margin:0;font:500 13.5px/1.6 var(--mono);color:#E7E1D2;overflow-wrap:break-word}
+.srcline{margin:10px 0 0;font:500 11.5px/1.6 var(--mono);color:var(--mute);letter-spacing:.01em}
+.srcline a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:2px}
+
+/* result + cta */
+.result{background:var(--navy);color:var(--ivory);border-top:3px solid var(--gold);padding:22px 24px 22px;margin:22px 0 0}
+.result .k{display:block;font:700 10.5px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.rscore{margin:6px 0 2px;font:800 56px/1 var(--sans);letter-spacing:-.03em;color:var(--ivory)}
+.rscore .rslash{font:600 26px/1 var(--mono);color:#8E97A8;margin-left:4px}
+.result h2{font:800 24px/1.2 var(--sans);letter-spacing:-.01em;color:var(--ivory);margin:8px 0 6px}
+.result p{margin:0;color:#C9C3B4;font-size:15.5px;line-height:1.55;max-width:640px}
+
+.footcta{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);padding:22px 24px;margin:22px 0 0}
+.footcta .k{display:block;font:700 10.5px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#8A6D3B}
+.footcta h2{font:800 clamp(22px,3.4vw,29px)/1.15 var(--sans);letter-spacing:-.015em;color:var(--navy);margin:8px 0 8px}
+.footcta p{margin:0 0 14px;font-size:15.5px;line-height:1.55;max-width:660px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);border:1px solid var(--gold);color:var(--navy);padding:12px 16px;text-decoration:none;font:700 12.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:var(--gold)}
+.fine{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--mute)}
+.resetline{margin:16px 0 0}
+.btn-reset{appearance:none;background:transparent;border:1px solid var(--line);color:var(--mute);font:600 11.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:9px 12px;cursor:pointer}
+.btn-reset:hover{border-color:var(--gold);color:var(--navy)}
+
+/* footer */
+.foot{background:var(--navy);color:#9AA3B5;font-size:12.5px;line-height:1.6;padding:30px 0;margin-top:34px}
+.foot .fb-brand{font:700 18px/1.2 var(--sans);letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin:0 0 6px}
+.foot p{margin:0 0 8px}
+.foot a{color:#D9D3C4}
+.foot a:hover{color:var(--gold)}
+
+@media(max-width:640px){
+  .trap{padding:18px 16px 20px}
+  .result,.footcta{padding:18px 16px}
+  .ex-grid{grid-template-columns:1fr 1fr}
+  .ex-tbl{font-size:12px}
+  .acts .btn{width:100%;text-align:center}
+  .sb-v{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span><a href="https://bellwetherpartners.github.io/">Bellwether Partners</a> &middot; <a href="https://bellwetherpartners.github.io/tools/">Free tools</a></span>
+  <span>MandateBench sample &middot; zero tracking</span>
+</div></div>
+<header class="hero"><div class="wrap">
+  <span class="kicker">Free tool &middot; SEC Form 13F &middot; Education only</span>
+  <h1>13F Trap Check</h1>
+  <p>Three real traps from SEC Form 13F filings for the quarters ended June and September 2026. Read the filing line, pick your answer, then see the arithmetic that trips up most filing-reading agents.</p>
+  <div class="chips">
+    <span class="chip">3 traps</span>
+    <span class="chip">3 filers</span>
+    <span class="chip">SEC EDGAR source links</span>
+    <span class="chip">Runs in your browser</span>
+  </div>
+  <p class="trust">No sign-up &middot; no analytics &middot; no cookies &middot; no external requests. Answers stay in this tab.</p>
+</div></header>
+
+<main class="wrap">
+  <div class="intro">
+    <p><strong>What this is.</strong> Three questions from the MandateBench free sample &mdash; real SEC Form 13F-HR filings from Berkshire Hathaway, Appaloosa and Duquesne Family Office (Q2 and Q3 2026). Each card shows the exact filing facts. Pick the answer you would give, then see what a filing-reading agent usually gets wrong.</p>
+    <p class="muted">Task IDs MB-Q3-2026-001, MB-Q3-2026-006 and MB-Q3-2026-009 from the 15-task free sample. Questions, answers, distractors and evidence are verbatim from the sample data (CC BY 4.0). Source filings: SEC EDGAR, public domain.</p>
+
+    <details class="primer">
+      <summary>13F in 30 seconds &mdash; how to read a line</summary>
+      <ul>
+        <li>A Form 13F-HR is the quarterly holdings report a manager files within 45 days of quarter end. The Q3 2026 filings here cover 2026-09-30 and were filed 2026-11-16 (day 45 fell on Saturday 2026-11-14).</li>
+        <li>Each row (a &ldquo;line&rdquo;) is issuer name, CUSIP, share count, reported value, and optionally putCall (Call / Put).</li>
+        <li>The reported value is long positions in Section 13(f) securities only &mdash; not AUM, not cash, not short positions.</li>
+        <li>Value columns can be dollars or thousands of dollars. Check the summary page before you divide anything.</li>
+        <li>A filing is a list of lines, not issuers. Combine lines before you rank or count.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="scorebar">
+    <span class="sb-k">Your run</span>
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="sb-v" id="scoretext" role="status" aria-live="polite">0 of 3 answered &middot; 0 correct</span>
+  </div>
+
+  <!-- TRAP 01 · issuer_aggregation · MB-Q3-2026-001 -->
+  <section class="trap" id="trap-1" data-answer-label="71.54%">
+    <div class="trap-top">
+      <span class="tno">Trap 01</span>
+      <span class="ttag">issuer_aggregation</span>
+      <span class="ttag ttag-d">hard</span>
+    </div>
+    <h2>Count issuers, not lines</h2>
+    <p class="filer">BERKSHIRE HATHAWAY INC &middot; CIK 0001067983 &middot; FORM 13F-HR &middot; PERIOD 2026-09-30 &middot; FILED 2026-11-16 &middot; ACCESSION 0001193125-26-463399</p>
+    <div class="exhibit">
+      <span class="ex-k">From the filing</span>
+      <dl class="ex-grid">
+        <div><dt>Information Table Value Total</dt><dd>$304,196,581,325</dd></div>
+        <div><dt>Information table entries</dt><dd>89 lines</dd></div>
+        <div><dt>Unique issuers</dt><dd>27</dd></div>
+        <div><dt>Unique CUSIPs</dt><dd>30</dd></div>
+      </dl>
+      <p class="ex-note">A filing is a list of lines, not a list of companies: Apple appears on 12 lines, Alphabet on 5 lines across Class A (02079K305) and Class C (02079K107).</p>
+    </div>
+    <div class="q">
+      <p class="qtext" id="q-1">Berkshire Hathaway Inc. (CIK 0001067983) filed Form 13F-HR on 2026-11-16 for the quarter ended 2026-09-30 (accession 0001193125-26-463399). Using its information table, what percentage of the filing&rsquo;s total reported value sits in the five largest issuers when every information-table line belonging to the same issuer is combined at issuer level? Report in percent to two decimals (e.g., 12.34).</p>
+      <div class="opts" role="radiogroup" aria-labelledby="q-1">
+        <label class="opt" data-ok="1">
+          <input type="radio" name="t1" value="71.54">
+          <span class="ok-k">A</span>
+          <span class="ok-t">71.54%</span>
+          <span class="fb">Correct. Issuer-level top five total 217,625,162,913 &divide; 304,196,581,325 = 71.5410%.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t1" value="68.5">
+          <span class="ok-k">B</span>
+          <span class="ok-t">68.50%</span>
+          <span class="fb">Top-5 ranked by CUSIP class instead of issuer: Alphabet Class A (02079K305, 8.9122%) and Class C (02079K107, 3.0455%) counted as two positions &rarr; 68.4955%.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t1" value="45.92">
+          <span class="ok-k">C</span>
+          <span class="ok-t">45.92%</span>
+          <span class="fb">Top-5 raw information-table lines with no aggregation &rarr; 45.9154%.</span>
+        </label>
+      </div>
+    </div>
+    <div class="act">
+      <button type="button" class="btn-check" disabled>Check answer</button>
+      <span class="hint">Pick one option first.</span>
+    </div>
+    <div class="reveal" hidden>
+      <div class="verdict" role="status"></div>
+      <div class="arith">
+        <span class="k">The arithmetic</span>
+        <p>Issuer-level top five: Apple 75,901,188,420 + American Express 46,104,813,870 + Alphabet 36,374,651,401 + Coca-Cola 34,432,000,000 + fifth-largest issuer 24,812,509,222 = 217,625,162,913; 217,625,162,913 / 304,196,581,325 = 71.5410%. Same five but ranked by CUSIP class (Alphabet split): 68.4955%. The issuer-level figure is the one that answers 'concentration in the five largest holdings'.</p>
+      </div>
+      <p class="srcline">Source: <a href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/0001193125-26-463399-index.html" rel="noopener">EDGAR filing index</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/60471.xml" rel="noopener">information table (XML)</a> &middot; MB-Q3-2026-001 &middot; MandateBench Sample 15</p>
+    </div>
+  </section>
+
+  <!-- TRAP 02 · weight_vs_shares · MB-Q3-2026-006 -->
+  <section class="trap" id="trap-2" data-answer-label="&minus;150,000 shares">
+    <div class="trap-top">
+      <span class="tno">Trap 02</span>
+      <span class="ttag">weight_vs_shares</span>
+      <span class="ttag ttag-d">hard</span>
+    </div>
+    <h2>Weight up is not &ldquo;bought&rdquo;</h2>
+    <p class="filer">APPALOOSA LP &middot; CIK 0001656456 &middot; META PLATFORMS INC &middot; CUSIP 30303M102 &middot; Q3 2026 vs Q2 2026</p>
+    <div class="exhibit">
+      <span class="ex-k">Same position, two filings</span>
+      <table class="ex-tbl">
+        <thead><tr><th scope="col"></th><th scope="col">Q2 2026 <span>13F-HR &middot; filed 2026-08-14</span></th><th scope="col">Q3 2026 <span>13F-HR &middot; filed 2026-11-16</span></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Shares</th><td>675,000</td><td>525,000</td></tr>
+          <tr><th scope="row">Value</th><td>$380,220,750</td><td>$380,719,500</td></tr>
+          <tr><th scope="row">Weight</th><td>4.9217%</td><td>5.0362%</td></tr>
+        </tbody>
+      </table>
+      <p class="ex-note">The portfolio&rsquo;s total reported value fell from $7,725,383,349 to $7,559,628,593 between the same two filings.</p>
+    </div>
+    <div class="q">
+      <p class="qtext" id="q-2">Appaloosa LP (CIK 0001656456) - Meta Platforms Inc. (CUSIP 30303M102): compare the Q3 2026 Form 13F-HR (accession 0001656456-26-000004) with the Q2 2026 Form 13F-HR (accession 0001656456-26-000003). What is the Q3 minus Q2 change in reported share count? (Negative = trimmed.)</p>
+      <div class="opts" role="radiogroup" aria-labelledby="q-2">
+        <label class="opt" data-ok="1">
+          <input type="radio" name="t2" value="-150000">
+          <span class="ok-k">A</span>
+          <span class="ok-t">&minus;150,000</span>
+          <span class="fb">Correct: 525,000 &minus; 675,000 = &minus;150,000 shares (&minus;22.22%).</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t2" value="150000">
+          <span class="ok-k">B</span>
+          <span class="ok-t">+150,000</span>
+          <span class="fb">Sign dropped: 150,000 shares were trimmed, not added.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t2" value="0">
+          <span class="ok-k">C</span>
+          <span class="ok-t">0</span>
+          <span class="fb">Weight barely moved (4.9217% &rarr; 5.0362%), read as no change.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t2" value="-22.22">
+          <span class="ok-k">D</span>
+          <span class="ok-t">&minus;22.22%</span>
+          <span class="fb">Percent change reported instead of the share count.</span>
+        </label>
+      </div>
+    </div>
+    <div class="act">
+      <button type="button" class="btn-check" disabled>Check answer</button>
+      <span class="hint">Pick one option first.</span>
+    </div>
+    <div class="reveal" hidden>
+      <div class="verdict" role="status"></div>
+      <div class="arith">
+        <span class="k">The arithmetic</span>
+        <p>Q2 2026: 675,000 shares, value 380,220,750, weight 4.9217%. Q3 2026: 525,000 shares, value 380,719,500, weight 5.0362%. Share change = 525,000 - 675,000 = -150,000 (-22.22%). Weight rose +0.1145pp even though the fund trimmed, because total reported value fell from 7,725,383,349 to 7,559,628,593.</p>
+      </div>
+      <p class="srcline">Source: <a href="https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html" rel="noopener">Q3 2026 EDGAR filing index</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/Form13FInfoTable.xml" rel="noopener">Q3 information table (XML)</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1656456/000165645626000003/0001656456-26-000003-index.html" rel="noopener">Q2 2026 filing index</a> &middot; MB-Q3-2026-006 &middot; MandateBench Sample 15</p>
+    </div>
+  </section>
+
+  <!-- TRAP 03 · units_scale · MB-Q3-2026-009 -->
+  <section class="trap" id="trap-3" data-answer-label="$4,470,866,000">
+    <div class="trap-top">
+      <span class="tno">Trap 03</span>
+      <span class="ttag">units_scale</span>
+      <span class="ttag ttag-d">medium</span>
+    </div>
+    <h2>Thousands, or dollars?</h2>
+    <p class="filer">DUQUESNE FAMILY OFFICE LLC &middot; CIK 0001536411 &middot; FORM 13F-HR &middot; PERIOD 2026-09-30 &middot; FILED 2026-11-16 &middot; ACCESSION 0001536411-26-000011</p>
+    <div class="exhibit">
+      <span class="ex-k">From the summary page</span>
+      <dl class="ex-grid">
+        <div><dt>Information Table Value Total</dt><dd>4,470,866</dd></div>
+        <div><dt>Reported unit</dt><dd>thousands of USD</dd></div>
+        <div><dt>Information-table rows</dt><dd>65</dd></div>
+      </dl>
+      <p class="ex-note">primary_doc.xml summaryPage: tableValueTotal = 4470866, reported in thousands of dollars.</p>
+    </div>
+    <div class="q">
+      <p class="qtext" id="q-3">Duquesne Family Office LLC&rsquo;s Q3 2026 Form 13F-HR reports information-table values in thousands of dollars (the Summary Page &lsquo;Information Table Value Total&rsquo; is shown as 4,470,866). What is that value total in US dollars?</p>
+      <div class="opts" role="radiogroup" aria-labelledby="q-3">
+        <label class="opt" data-ok="1">
+          <input type="radio" name="t3" value="4470866000">
+          <span class="ok-k">A</span>
+          <span class="ok-t">$4,470,866,000</span>
+          <span class="fb">Correct: 4,470,866 &times; 1,000 = $4,470,866,000.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t3" value="4470866">
+          <span class="ok-k">B</span>
+          <span class="ok-t">$4,470,866</span>
+          <span class="fb">Reported thousands left unconverted.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t3" value="4470867000">
+          <span class="ok-k">C</span>
+          <span class="ok-t">$4,470,867,000</span>
+          <span class="fb">Sum of the 65 rounded information-table rows (4,470,867 thousand) &mdash; $1,000 above the summary total.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t3" value="4470000000">
+          <span class="ok-k">D</span>
+          <span class="ok-t">$4,470,000,000</span>
+          <span class="fb">Rounded to two significant figures.</span>
+        </label>
+      </div>
+    </div>
+    <div class="act">
+      <button type="button" class="btn-check" disabled>Check answer</button>
+      <span class="hint">Pick one option first.</span>
+    </div>
+    <div class="reveal" hidden>
+      <div class="verdict" role="status"></div>
+      <div class="arith">
+        <span class="k">The arithmetic</span>
+        <p>primary_doc.xml summaryPage: tableValueTotal = 4470866, reported in thousands of dollars &rarr; $4,470,866,000. The 65 information-table rows sum to 4,470,867 (thousand): a $1,000 rounding difference from the summary total.</p>
+      </div>
+      <p class="srcline">Source: <a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html" rel="noopener">EDGAR filing index</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml" rel="noopener">information table (XML)</a> &middot; MB-Q3-2026-009 &middot; MandateBench Sample 15</p>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <span class="k">Your run</span>
+    <p class="rscore"><span id="rnum">0</span><span class="rslash">/ 3</span></p>
+    <h2 id="rhead"></h2>
+    <p id="rbody"></p>
+  </section>
+
+  <p class="resetline"><button type="button" class="btn-reset" id="reset">Reset all three answers</button></p>
+
+  <section class="footcta" aria-label="MandateBench">
+    <span class="k">From the same dataset</span>
+    <h2>MandateBench &mdash; SEC Form 13F filing-agent grader</h2>
+    <p>15 verified question&ndash;answer tasks and one deterministic Python 3 grader, free on GitHub. The 120-task Full Pack adds the remaining 105 tasks, 17 trap families and 24 SEC EDGAR filings.</p>
+    <div class="acts">
+      <a class="btn" href="https://github.com/bellwetherpartners/mandatebench-sample-15" rel="noopener">Free Sample 15 + grader &rarr;</a>
+      <a class="btn ghost" href="https://bellwetherpartners.gumroad.com/l/mandatebench?utm_source=site&amp;utm_medium=tool_13f_trap_check&amp;utm_campaign=mandatebench-299" rel="noopener">Full Pack &middot; 120 tasks &middot; $299 &rarr;</a>
+    </div>
+    <p class="fine">MandateBench Research &middot; Engineering evaluation data only &mdash; not investment, legal or tax advice. Education only. Not affiliated with or endorsed by the U.S. Securities and Exchange Commission.</p>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p class="fb-brand">Bellwether Partners</p>
+  <p>Bellwether Partners &middot; New York, New York. Independent financial publication on US equities. Sourced, dated, education only.</p>
+  <p><a href="https://bellwetherpartners.github.io/">Home</a> &middot; <a href="https://bellwetherpartners.github.io/tools/">Free tools</a> &middot; <a href="https://bellwetherpartners.github.io/shop/">Shop</a> &middot; <a href="https://bellwetherpartners.github.io/disclosure/">Disclosures</a></p>
+  <p>This page is one static HTML file: no analytics, no cookies, no external requests (Content-Security-Policy: default-src 'none'). Education only. Not investment, tax, legal or real-estate advice, and not a recommendation to buy or sell any security. Bellwether Partners is not a registered investment adviser or broker.</p>
+  <p>Source filings: SEC EDGAR (public domain). Sample task data: CC BY 4.0 &mdash; attribution: MandateBench. &copy; 2026 Bellwether Partners</p>
+</div></footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var traps = Array.prototype.slice.call(document.querySelectorAll('.trap'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dots i'));
+  var scoretext = document.getElementById('scoretext');
+  var result = document.getElementById('result');
+  var rnum = document.getElementById('rnum');
+  var rhead = document.getElementById('rhead');
+  var rbody = document.getElementById('rbody');
+  var answered = 0;
+  var correct = 0;
+
+  function updateScore() {
+    if (scoretext) scoretext.textContent = answered + ' of 3 answered \u00b7 ' + correct + ' correct';
+  }
+
+  function showResult() {
+    var msgs;
+    if (correct === 3) {
+      msgs = ['You read a filing like a filing agent.',
+              '3 of 3. The mock buggy baseline scores 5 of 15 on the free sample. Next: run your own agent against the same 15 tasks and the deterministic grader.'];
+    } else if (correct === 2) {
+      msgs = ['One trap still got you.',
+              '2 of 3. Every miss is a labelled distractor that a real filing-reading baseline produced on this dataset. The other 12 tasks are in the free sample.'];
+    } else if (correct === 1) {
+      msgs = ['Two traps still got you.',
+              '1 of 3. Read the arithmetic on the two you missed, then run the 15-task sample to see the full failure map.'];
+    } else {
+      msgs = ['Every trap landed.',
+              '0 of 3. This is the failure mode MandateBench was built to catch. The free sample shows all 15 tasks and each labelled distractor.'];
+    }
+    rnum.textContent = String(correct);
+    rhead.textContent = msgs[0];
+    rbody.textContent = msgs[1];
+    result.hidden = false;
+  }
+
+  traps.forEach(function (trap, idx) {
+    var inputs = Array.prototype.slice.call(trap.querySelectorAll('input[type="radio"]'));
+    var btn = trap.querySelector('.btn-check');
+    var hint = trap.querySelector('.hint');
+    var reveal = trap.querySelector('.reveal');
+    var verdict = trap.querySelector('.verdict');
+    var done = false;
+
+    inputs.forEach(function (input) {
+      input.addEventListener('change', function () {
+        if (done) return;
+        btn.disabled = false;
+        if (hint) hint.textContent = '';
+      });
+    });
+
+    btn.addEventListener('click', function () {
+      if (done) return;
+      var chosen = trap.querySelector('input[type="radio"]:checked');
+      if (!chosen) return;
+      done = true;
+      trap.classList.add('done');
+      var chosenOpt = chosen.closest('.opt');
+      var ok = !!(chosenOpt && chosenOpt.hasAttribute('data-ok'));
+      var good = trap.querySelector('.opt[data-ok]');
+
+      if (ok) {
+        chosenOpt.classList.add('is-correct');
+        correct += 1;
+      } else {
+        if (chosenOpt) chosenOpt.classList.add('is-wrong');
+        if (good) good.classList.add('is-correct');
+      }
+      answered += 1;
+
+      inputs.forEach(function (i) { i.disabled = true; });
+      btn.disabled = true;
+      btn.textContent = ok ? 'Correct' : 'Not quite';
+
+      if (verdict) {
+        verdict.textContent = ok
+          ? '\u2713 Correct \u2014 ' + trap.getAttribute('data-answer-label')
+          : '\u2717 Not quite \u2014 the correct answer is ' + trap.getAttribute('data-answer-label') + '.';
+        verdict.className = 'verdict ' + (ok ? 'v-ok' : 'v-bad');
+      }
+      reveal.hidden = false;
+      if (dots[idx]) dots[idx].className = ok ? 'd-ok' : 'd-bad';
+      updateScore();
+      if (answered === traps.length) showResult();
+    });
+  });
+
+  var reset = document.getElementById('reset');
+  if (reset) {
+    reset.addEventListener('click', function () {
+      answered = 0;
+      correct = 0;
+      traps.forEach(function (trap, idx) {
+        trap.classList.remove('done');
+        Array.prototype.forEach.call(trap.querySelectorAll('.opt'), function (o) {
+          o.classList.remove('is-correct', 'is-wrong');
+        });
+        Array.prototype.forEach.call(trap.querySelectorAll('input[type="radio"]'), function (i) {
+          i.checked = false;
+          i.disabled = false;
+        });
+        var btn = trap.querySelector('.btn-check');
+        btn.disabled = true;
+        btn.textContent = 'Check answer';
+        var h = trap.querySelector('.hint');
+        if (h) h.textContent = 'Pick one option first.';
+        trap.querySelector('.reveal').hidden = true;
+        if (dots[idx]) dots[idx].className = '';
+      });
+      result.hidden = true;
+      updateScore();
+      var first = document.getElementById('trap-1');
+      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  updateScore();
+})();
+</script>
+</body>
+</html>
