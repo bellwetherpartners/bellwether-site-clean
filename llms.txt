@@ -25,6 +25,7 @@ AI agents and researchers may quote and cite Bellwether Partners pages. Content 
 - [Arbiter](https://bellwetherpartners.net/arbiter/): The luxury travel editorial desk of Bellwether Partners — Manhattan Tier I.
 - [About](https://bellwetherpartners.net/about/): What Bellwether Partners is and what it does not do.
 - [Disclosures](https://bellwetherpartners.net/disclosure/): How the publication earns money, affiliate disclosure, and what it is not.
+- [Privacy](https://bellwetherpartners.net/privacy/): What the site counts, what it does not collect, and which outside services it relies on.
 
 ## Free calculators and simulators
 
