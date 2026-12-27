@@ -6,10 +6,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
 <meta name="color-scheme" content="dark">
 <title>13F Trap Check: three real SEC Form 13F filing traps | Bellwether Partners</title>
-<meta name="description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic that trips up filing-reading agents. Free, no sign-up, zero tracking.">
+<meta name="description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic behind it. Free, no sign-up, zero tracking.">
 <link rel="canonical" href="https://bellwetherpartners.net/tools/13f-trap-check/">
 <meta property="og:title" content="13F Trap Check: three real SEC Form 13F filing traps | Bellwether Partners">
-<meta property="og:description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic that trips up filing-reading agents.">
+<meta property="og:description" content="Three real traps from SEC Form 13F filings (Q2-Q3 2026). Pick the answer, then see the arithmetic behind it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bellwetherpartners.net/tools/13f-trap-check/">
 <meta property="og:image" content="https://bellwetherpartners.net/og.png">
@@ -145,9 +145,12 @@ main{padding-bottom:10px}
 /* result + cta */
 .result{background:rgba(200,168,94,.07);color:var(--ivory);border:1px solid rgba(200,168,94,.35);border-top:2px solid var(--gold);border-radius:16px;padding:22px 24px 22px;margin:22px 0 0}
 .result .k{display:block;font:700 10.5px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.rscore{margin:6px 0 2px;font:800 56px/1 var(--sans);letter-spacing:-.03em;color:var(--ivory)}
+.result .rscore{margin:6px 0 2px;font:800 56px/1 var(--sans);letter-spacing:-.03em;color:var(--ivory)}
 .rscore .rslash{font:600 26px/1 var(--mono);color:#8E97A8;margin-left:4px}
 .result h2{font:800 24px/1.2 var(--sans);letter-spacing:-.01em;color:var(--ivory);margin:8px 0 6px}
+.result .next{margin:18px 0 0;border-top:1px solid rgba(200,168,94,.35);padding-top:16px}
+.result .next .acts{margin:14px 0 0}
+.result .next .fine{margin:12px 0 0;font-size:12px;color:var(--mute)}
 .result p{margin:0;color:#C9C3B4;font-size:15.5px;line-height:1.55;max-width:640px}
 
 .footcta{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:16px;padding:22px 24px;margin:22px 0 0}
@@ -159,7 +162,7 @@ main{padding-bottom:10px}
 .btn:hover{background:var(--gold-bright);border-color:var(--gold-bright);color:var(--navy)}
 .btn.ghost{background:transparent;color:var(--ivory);border-color:var(--line-2)}
 .btn.ghost:hover{background:transparent;color:var(--gold);border-color:var(--gold)}
-.fine{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--mute)}
+.footcta .fine{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--mute)}
 .resetline{margin:16px 0 0}
 .btn-reset{appearance:none;background:transparent;border:1px solid var(--line);color:var(--mute);font:600 11.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:9px 12px;cursor:pointer}
 .btn-reset:hover{border-color:var(--gold);color:var(--gold)}
@@ -190,7 +193,7 @@ main{padding-bottom:10px}
 <header class="hero"><div class="wrap">
   <span class="kicker">Free tool &middot; SEC Form 13F &middot; Education only</span>
   <h1>13F Trap Check</h1>
-  <p>Three real traps from SEC Form 13F filings for the quarters ended June and September 2026. Read the filing line, pick your answer, then see the arithmetic that trips up most filing-reading agents.</p>
+  <p>Three real traps from SEC Form 13F filings for the quarters ended June and September 2026. Read the filing line, pick your answer, then see the arithmetic behind it.</p>
   <div class="chips">
     <span class="chip">3 traps</span>
     <span class="chip">3 filers</span>
@@ -202,7 +205,7 @@ main{padding-bottom:10px}
 
 <main class="wrap">
   <div class="intro">
-    <p><strong>What this is.</strong> Three questions from the MandateBench free sample &mdash; real SEC Form 13F-HR filings from Berkshire Hathaway, Appaloosa and Duquesne Family Office (Q2 and Q3 2026). Each card shows the exact filing facts. Pick the answer you would give, then see what a filing-reading agent usually gets wrong.</p>
+    <p><strong>What this is.</strong> Three questions from the MandateBench free sample &mdash; real SEC Form 13F-HR filings from Berkshire Hathaway, Appaloosa and Duquesne Family Office (Q2 and Q3 2026). Each card shows the exact filing facts. Pick the answer you would give, then see how each wrong answer happens.</p>
     <p class="muted">Task IDs MB-Q3-2026-001, MB-Q3-2026-006 and MB-Q3-2026-009 from the 15-task free sample. Questions, answers, distractors and evidence are verbatim from the sample data (CC BY 4.0). Source filings: SEC EDGAR, public domain.</p>
 
     <details class="primer">
@@ -409,16 +412,31 @@ main{padding-bottom:10px}
     <p class="rscore"><span id="rnum">0</span><span class="rslash">/ 3</span></p>
     <h2 id="rhead"></h2>
     <p id="rbody"></p>
+    <div class="next">
+      <p><strong>Want this arithmetic already done for six managers?</strong> The 13F Conviction Pack puts the top-five holdings and weights of Berkshire, Appaloosa, Duquesne, Bridgewater, Citadel and Pershing Square in one Excel workbook, with a blank calculator for your own holdings.</p>
+      <div class="acts"><a class="btn" id="cta-pack-result" href="https://bellwetherpartners.gumroad.com/l/13f-conviction-pack?utm_source=site&amp;utm_medium=tool_13f_trap_check&amp;utm_campaign=13f-conviction-pack&amp;utm_content=result" rel="noopener">See the 13F Pack &middot; $39 &rarr;</a></div>
+      <p class="fine">Our own product. Q3 2026 filings only. Education only &mdash; not investment advice.</p>
+    </div>
   </section>
 
   <p class="resetline"><button type="button" class="btn-reset" id="reset">Reset all three answers</button></p>
 
-  <section class="footcta" aria-label="MandateBench">
-    <span class="k">From the same dataset</span>
+  <section class="footcta" id="for-investors" aria-label="The 13F Conviction Pack">
+    <span class="k">If you read 13Fs yourself</span>
+    <h2>The 13F Conviction Pack &mdash; 2026 Q3</h2>
+    <p>Six managers in one Excel workbook: total reported value, the top-five holdings with weights, concentration and a link to each EDGAR filing. Then a blank sheet that runs the same arithmetic on your own holdings, and a 3-page year-end check.</p>
+    <div class="acts">
+      <a class="btn" id="cta-pack-footer" href="https://bellwetherpartners.gumroad.com/l/13f-conviction-pack?utm_source=site&amp;utm_medium=tool_13f_trap_check&amp;utm_campaign=13f-conviction-pack&amp;utm_content=footer" rel="noopener">See the 13F Pack &middot; $39 &rarr;</a>
+    </div>
+    <p class="fine">Our own product, sold on Gumroad. Reported 13F holdings only, as of September 30, 2026. Education only &mdash; not investment advice.</p>
+  </section>
+
+  <section class="footcta" id="for-builders" aria-label="MandateBench">
+    <span class="k">If you build software that reads 13Fs</span>
     <h2>MandateBench &mdash; SEC Form 13F filing-agent grader</h2>
     <p>15 verified question&ndash;answer tasks and one deterministic Python 3 grader, free on GitHub. The 120-task Full Pack adds the remaining 105 tasks, 17 trap families and 24 SEC EDGAR filings.</p>
     <div class="acts">
-      <a class="btn" href="https://github.com/bellwetherpartners/mandatebench-sample-15" rel="noopener">Free Sample 15 + grader &rarr;</a>
+      <a class="btn ghost" href="https://github.com/bellwetherpartners/mandatebench-sample-15" rel="noopener">Free Sample 15 + grader &rarr;</a>
       <a class="btn ghost" href="https://bellwetherpartners.gumroad.com/l/mandatebench?utm_source=site&amp;utm_medium=tool_13f_trap_check&amp;utm_campaign=mandatebench-299" rel="noopener">Full Pack &middot; 120 tasks &middot; $299 &rarr;</a>
     </div>
     <p class="fine">MandateBench Research &middot; Engineering evaluation data only &mdash; not investment, legal or tax advice. Education only. Not affiliated with or endorsed by the U.S. Securities and Exchange Commission.</p>
@@ -454,17 +472,17 @@ main{padding-bottom:10px}
   function showResult() {
     var msgs;
     if (correct === 3) {
-      msgs = ['You read a filing like a filing agent.',
-              '3 of 3. The mock buggy baseline scores 5 of 15 on the free sample. Next: run your own agent against the same 15 tasks and the deterministic grader.'];
+      msgs = ['You read all three correctly.',
+              '3 of 3. You combined share classes, separated weight from share count, and checked the units. The same three checks apply to every 13F you open.'];
     } else if (correct === 2) {
       msgs = ['One trap still got you.',
-              '2 of 3. Every miss is a labelled distractor that a real filing-reading baseline produced on this dataset. The other 12 tasks are in the free sample.'];
+              '2 of 3. Read the arithmetic on the one you missed. The same mistake can appear in any 13F headline.'];
     } else if (correct === 1) {
       msgs = ['Two traps still got you.',
-              '1 of 3. Read the arithmetic on the two you missed, then run the 15-task sample to see the full failure map.'];
+              '1 of 3. Read the arithmetic on the two you missed before you trust the next 13F headline.'];
     } else {
       msgs = ['Every trap landed.',
-              '0 of 3. This is the failure mode MandateBench was built to catch. The free sample shows all 15 tasks and each labelled distractor.'];
+              '0 of 3. The numbers in the filings were right. How the lines are combined, compared and scaled is what changes the answer.'];
     }
     rnum.textContent = String(correct);
     rhead.textContent = msgs[0];
@@ -478,21 +496,19 @@ main{padding-bottom:10px}
     var hint = trap.querySelector('.hint');
     var reveal = trap.querySelector('.reveal');
     var verdict = trap.querySelector('.verdict');
-    var done = false;
 
     inputs.forEach(function (input) {
       input.addEventListener('change', function () {
-        if (done) return;
+        if (trap.classList.contains('done')) return;
         btn.disabled = false;
         if (hint) hint.textContent = '';
       });
     });
 
     btn.addEventListener('click', function () {
-      if (done) return;
+      if (trap.classList.contains('done')) return;
       var chosen = trap.querySelector('input[type="radio"]:checked');
       if (!chosen) return;
-      done = true;
       trap.classList.add('done');
       var chosenOpt = chosen.closest('.opt');
       var ok = !!(chosenOpt && chosenOpt.hasAttribute('data-ok'));
