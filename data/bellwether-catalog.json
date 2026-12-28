@@ -50,7 +50,11 @@
       ]
     },
     "x": "https://x.com/Bellwether_Ptnr",
-    "instagram": "https://www.instagram.com/bellwether_partners/"
+    "threads": "https://www.threads.com/@bellwether_partners",
+    "instagram": "https://www.instagram.com/bellwether_partners/",
+    "instagram_arbiter": "https://www.instagram.com/bellwether_arbiter_elegantiae/",
+    "mandatebench": "https://mandatebench.com/",
+    "gumroad": "https://bellwetherpartners.gumroad.com"
   },
   "hubs": [
     {

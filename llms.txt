@@ -153,7 +153,11 @@ Static, read-only JSON for SEC Form 13F-HR holdings (Q3 2026: period 2026-09-30,
 - [YouTube — Warren Buffett's Circle of Competence: How to Build a Core + Satellite](https://youtu.be/XuURTfGGRLM): How a circle of competence maps to a core-plus-satellite portfolio.
 - [YouTube channel](https://www.youtube.com/@BellwetherPartners)
 - [X](https://x.com/Bellwether_Ptnr)
+- [Threads](https://www.threads.com/@bellwether_partners)
 - [Instagram](https://www.instagram.com/bellwether_partners/)
+- [The Arbiter on Instagram](https://www.instagram.com/bellwether_arbiter_elegantiae/)
+- [MandateBench](https://mandatebench.com/): Deterministic edge-case tests for AI filing agents — 120 SEC 13F tasks, free 15-task sample.
+- [Gumroad shop](https://bellwetherpartners.gumroad.com)
 
 ## Optional
 
