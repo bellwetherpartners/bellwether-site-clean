@@ -251,23 +251,23 @@ main{padding-bottom:10px}
     <div class="q">
       <p class="qtext" id="q-1">Berkshire Hathaway Inc. (CIK 0001067983) filed Form 13F-HR on 2026-11-16 for the quarter ended 2026-09-30 (accession 0001193125-26-463399). Using its information table, what percentage of the filing&rsquo;s total reported value sits in the five largest issuers when every information-table line belonging to the same issuer is combined at issuer level? Report in percent to two decimals (e.g., 12.34).</p>
       <div class="opts" role="radiogroup" aria-labelledby="q-1">
-        <label class="opt" data-ok="1">
-          <input type="radio" name="t1" value="71.54">
-          <span class="ok-k">A</span>
-          <span class="ok-t">71.54%</span>
-          <span class="fb">Correct. Issuer-level top five total 217,625,162,913 &divide; 304,196,581,325 = 71.5410%.</span>
-        </label>
         <label class="opt">
           <input type="radio" name="t1" value="68.5">
-          <span class="ok-k">B</span>
+          <span class="ok-k">A</span>
           <span class="ok-t">68.50%</span>
           <span class="fb">Top-5 ranked by CUSIP class instead of issuer: Alphabet Class A (02079K305, 8.9122%) and Class C (02079K107, 3.0455%) counted as two positions &rarr; 68.4955%.</span>
         </label>
         <label class="opt">
           <input type="radio" name="t1" value="45.92">
-          <span class="ok-k">C</span>
+          <span class="ok-k">B</span>
           <span class="ok-t">45.92%</span>
           <span class="fb">Top-5 raw information-table lines with no aggregation &rarr; 45.9154%.</span>
+        </label>
+        <label class="opt" data-ok="1">
+          <input type="radio" name="t1" value="71.54">
+          <span class="ok-k">C</span>
+          <span class="ok-t">71.54%</span>
+          <span class="fb">Correct. Issuer-level top five total 217,625,162,913 &divide; 304,196,581,325 = 71.5410%.</span>
         </label>
       </div>
     </div>
@@ -309,29 +309,29 @@ main{padding-bottom:10px}
     <div class="q">
       <p class="qtext" id="q-2">Appaloosa LP (CIK 0001656456) - Meta Platforms Inc. (CUSIP 30303M102): compare the Q3 2026 Form 13F-HR (accession 0001656456-26-000004) with the Q2 2026 Form 13F-HR (accession 0001656456-26-000003). What is the Q3 minus Q2 change in reported share count? (Negative = trimmed.)</p>
       <div class="opts" role="radiogroup" aria-labelledby="q-2">
+        <label class="opt">
+          <input type="radio" name="t2" value="150000">
+          <span class="ok-k">A</span>
+          <span class="ok-t">+150,000</span>
+          <span class="fb">Sign dropped: 150,000 shares were trimmed, not added.</span>
+        </label>
         <label class="opt" data-ok="1">
           <input type="radio" name="t2" value="-150000">
-          <span class="ok-k">A</span>
+          <span class="ok-k">B</span>
           <span class="ok-t">&minus;150,000</span>
           <span class="fb">Correct: 525,000 &minus; 675,000 = &minus;150,000 shares (&minus;22.22%).</span>
         </label>
         <label class="opt">
-          <input type="radio" name="t2" value="150000">
-          <span class="ok-k">B</span>
-          <span class="ok-t">+150,000</span>
-          <span class="fb">Sign dropped: 150,000 shares were trimmed, not added.</span>
+          <input type="radio" name="t2" value="-22.22">
+          <span class="ok-k">C</span>
+          <span class="ok-t">&minus;22.22%</span>
+          <span class="fb">Percent change reported instead of the share count.</span>
         </label>
         <label class="opt">
           <input type="radio" name="t2" value="0">
-          <span class="ok-k">C</span>
+          <span class="ok-k">D</span>
           <span class="ok-t">0</span>
           <span class="fb">Weight barely moved (4.9217% &rarr; 5.0362%), read as no change.</span>
-        </label>
-        <label class="opt">
-          <input type="radio" name="t2" value="-22.22">
-          <span class="ok-k">D</span>
-          <span class="ok-t">&minus;22.22%</span>
-          <span class="fb">Percent change reported instead of the share count.</span>
         </label>
       </div>
     </div>
@@ -370,17 +370,17 @@ main{padding-bottom:10px}
     <div class="q">
       <p class="qtext" id="q-3">Duquesne Family Office LLC&rsquo;s Q3 2026 Form 13F-HR reports information-table values in thousands of dollars (the Summary Page &lsquo;Information Table Value Total&rsquo; is shown as 4,470,866). What is that value total in US dollars?</p>
       <div class="opts" role="radiogroup" aria-labelledby="q-3">
-        <label class="opt" data-ok="1">
-          <input type="radio" name="t3" value="4470866000">
-          <span class="ok-k">A</span>
-          <span class="ok-t">$4,470,866,000</span>
-          <span class="fb">Correct: 4,470,866 &times; 1,000 = $4,470,866,000.</span>
-        </label>
         <label class="opt">
           <input type="radio" name="t3" value="4470866">
-          <span class="ok-k">B</span>
+          <span class="ok-k">A</span>
           <span class="ok-t">$4,470,866</span>
           <span class="fb">Reported thousands left unconverted.</span>
+        </label>
+        <label class="opt">
+          <input type="radio" name="t3" value="4470000000">
+          <span class="ok-k">B</span>
+          <span class="ok-t">$4,470,000,000</span>
+          <span class="fb">Rounded to two significant figures.</span>
         </label>
         <label class="opt">
           <input type="radio" name="t3" value="4470867000">
@@ -388,11 +388,11 @@ main{padding-bottom:10px}
           <span class="ok-t">$4,470,867,000</span>
           <span class="fb">Sum of the 65 rounded information-table rows (4,470,867 thousand) &mdash; $1,000 above the summary total.</span>
         </label>
-        <label class="opt">
-          <input type="radio" name="t3" value="4470000000">
+        <label class="opt" data-ok="1">
+          <input type="radio" name="t3" value="4470866000">
           <span class="ok-k">D</span>
-          <span class="ok-t">$4,470,000,000</span>
-          <span class="fb">Rounded to two significant figures.</span>
+          <span class="ok-t">$4,470,866,000</span>
+          <span class="fb">Correct: 4,470,866 &times; 1,000 = $4,470,866,000.</span>
         </label>
       </div>
     </div>
