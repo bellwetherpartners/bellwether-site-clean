@@ -261,6 +261,34 @@
       "publisher_note": "MandateBench Research. Engineering evaluation data only — not investment, legal, or tax advice; not affiliated with the U.S. SEC."
     },
     {
+      "id": "mandatebench-sample-15",
+      "sku": "mandatebench-sample-15",
+      "name": "MandateBench Sample-15 (free)",
+      "price": 0,
+      "currency": "USD",
+      "price_type": "free",
+      "url": "https://github.com/bellwetherpartners/mandatebench-sample-15",
+      "as_of": "2026-12-30",
+      "summary": "The free 15-task sample of MandateBench: SEC 13F tasks across 9 trap families, with a deterministic Python 3 stdlib grader. Runs offline, no API key. Ships a 15/15 perfect baseline and a 5/15 (33.3%) mock buggy baseline.",
+      "metrics": {
+        "tasks": 15,
+        "trap_families": 9,
+        "grader": "deterministic Python 3 stdlib",
+        "perfect_baseline": "15/15",
+        "mock_buggy_baseline": "5/15 (33.3%)"
+      },
+      "license": "Code MIT; sample task data CC BY 4.0 (attribution: MandateBench)",
+      "format": "GitHub repository: JSONL tasks, answers, two baselines, grade.py, README, LICENSE",
+      "upgrade_to": "mandatebench",
+      "topics": [
+        "AI evaluation",
+        "SEC 13F",
+        "LLM evaluation",
+        "SEC filings"
+      ],
+      "publisher_note": "MandateBench Research. Engineering evaluation data only — not investment, legal, or tax advice; not affiliated with the U.S. SEC."
+    },
+    {
       "id": "13f-conviction-pack",
       "sku": "13f-conviction-pack",
       "name": "The 13F Conviction Pack — 2026 Q3",
