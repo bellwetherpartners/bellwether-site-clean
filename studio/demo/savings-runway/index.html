@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>How long will your savings last? | Bellwether Studio</title>
+<meta name="description" content="Free calculator: how many years a spending plan lasts at a steady return, and how much two bad first years shorten it. Runs in your browser.">
+<link rel="canonical" href="https://bellwetherpartners.net/studio/demo/savings-runway/">
+<meta property="og:title" content="How long will your savings last? | Bellwether Studio"><meta property="og:description" content="How many years a spending plan lasts, and how much a rough start shortens it."><meta property="og:type" content="website"><meta property="og:url" content="https://bellwetherpartners.net/studio/demo/savings-runway/"><meta property="og:image" content="https://bellwetherpartners.net/og.png">
+<style>
+:root{--bg:#ffffff;--acc:#0068EF;--deep:#0052bd;--card:#f2f6fd;--line:#d6deea;--ink:#1f2320;--body:#363737;--mute:#5d625e;--bad:#a8321a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.mock{background:var(--ink);color:#fff;font-size:13px;padding:8px 20px;text-align:center}
+.wrap{max-width:728px;margin:0 auto;padding:22px 20px 30px}
+.pub{font-size:14px;font-weight:600;color:var(--deep);margin:0 0 6px}
+h1{font-size:31px;line-height:1.15;letter-spacing:-.02em;color:var(--ink);margin:0 0 8px;text-wrap:balance}
+.lede{font-family:Spectral,Georgia,"Times New Roman",serif;font-size:18px;margin:0 0 22px;max-width:58ch}
+h2{font-size:19px;letter-spacing:-.01em;color:var(--ink);margin:0 0 4px}
+.form{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 12px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:24px}
+.form label{font-size:13px;display:flex;flex-direction:column;justify-content:space-between;gap:5px}
+input[type=number]{width:100%;font-family:inherit;font-weight:600;font-size:17px;line-height:1.2;color:var(--ink);padding:9px 10px;border:1px solid #8f9690;border-radius:6px;background:#fff}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px;margin:0}
+.rng b{float:right;color:var(--ink);font-size:15px}
+.seg{display:flex;gap:0;margin:0 0 12px;border:1px solid var(--deep);border-radius:7px;overflow:hidden;width:max-content;max-width:100%}
+.seg button{font-family:inherit;font-weight:600;font-size:15px;line-height:1;padding:12px 18px;min-height:44px;border:0;background:transparent;color:var(--deep);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--deep);color:#fff}
+.big{font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--ink);margin:4px 0}
+.sub{margin:0;font-size:16px;max-width:62ch}
+section{margin-bottom:28px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th{font-weight:600;font-size:13px;color:var(--mute);text-align:right;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line);color:var(--ink)}
+td+td{white-space:nowrap}th:first-child,td:first-child{text-align:left}
+tr.on td{background:var(--card);font-weight:700}
+.neg{color:var(--bad)}
+svg{width:100%;height:auto;display:block;margin-top:12px}
+svg text{font-family:inherit;font-size:13px;fill:var(--mute)}
+svg text.k{fill:var(--ink);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-top:10px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
+details{border-top:1px solid var(--line);padding-top:12px;font-size:14px}
+summary{cursor:pointer;font-weight:600;color:var(--ink);padding:4px 0}
+details p{margin:8px 0}a{color:var(--deep)}
+.foot{font-size:13px;color:var(--mute);margin:14px 0 0}
+.cta{font-size:16px;font-weight:600;color:var(--ink);margin:18px 0 0}
+.err{color:var(--bad);font-size:14px;margin:-12px 0 18px}
+.reset{font-family:inherit;font-weight:600;font-size:14px;line-height:1;background:none;border:0;color:var(--deep);text-decoration:underline;padding:12px 0;cursor:pointer}
+@media(max-width:560px){.form{grid-template-columns:1fr 1fr}.form.one{grid-template-columns:1fr}h1{font-size:26px}.big{font-size:38px}td,th{padding-left:4px;padding-right:4px;font-size:14px}svg text{font-size:20px}}
+</style></head><body>
+<div class="mock">Demo by Bellwether Studio</div>
+<div class="wrap"><p class="pub"><a href="https://bellwetherpartners.net/studio/">Bellwether Studio</a></p>
+<h1>How long will your savings last?</h1><p class="lede">See how many years a spending plan holds up, and how much a rough start would shorten it.</p><div class="form"><label for="sav">Savings today ($)<input id="sav" type="number" inputmode="decimal" step="any" value="1000000"></label><label for="w">Spending from savings ($/year)<input id="w" type="number" inputmode="decimal" step="any" value="50000"></label><label for="r">Return in a normal year (%)<input id="r" type="number" inputmode="decimal" step="any" value="5"></label><label for="inf">Inflation (%/yr)<input id="inf" type="number" inputmode="decimal" step="any" value="3"></label><label for="bad">Return in each bad year (%)<input id="bad" type="number" inputmode="decimal" step="any" value="-15"></label><label for="nb">Bad years at the start<input id="nb" type="number" inputmode="decimal" step="1" value="2"></label></div><p class="err" id="err" role="alert" hidden></p><section aria-live="polite"><h2>With steady returns</h2><p class="big" id="yrs"></p><p class="sub" id="t"></p><div class="key"><span><i style="background:var(--acc)"></i>Steady returns</span><span><i style="background:#c2541f"></i>Bad years first</span></div><svg id="ch" role="img" aria-label="Savings left by year, steady returns and bad years first"></svg></section><section><h2>If you spent less, or more</h2><table><thead><tr><th>Spending a year</th><th>Share of savings</th><th>Steady</th><th>Bad years first</th></tr></thead><tbody id="tb"></tbody></table></section><details><summary>Method and limits</summary><p>Spending comes out at the start of each year and rises with inflation. The rest then earns that year's return. In the second line, the first years earn the bad-year return and every later year is normal. The test stops at 60 years.</p><p>Taxes, fees, Social Security and other income are left out. Returns are your assumptions and not a forecast.</p></details>
+<p class="foot">Runs in your browser. Nothing you type is stored or sent. Education only, not investment advice. <a href="https://bellwetherpartners.net/disclosure/">Disclosures</a>.</p>
+<p class="cta">Want this one for your readers? <a href="https://bellwetherpartners.net/studio/">$450, in your colours</a>.</p></div>
+<script>
+const C={
+ // withdraw at the start of each year, raise it with inflation, then apply the year's return
+ lasts(bal,w,r,inf,early,nEarly,cap){const path=[bal];let b=bal,x=w;
+  for(let i=0;i<cap;i++){if(b<x-1e-9)return{years:i+Math.max(0,b)/x,path:path.concat(0),out:true};
+   b=(b-x)*(1+(i<nEarly?early:r));path.push(b);x*=1+inf}return{years:cap,path,out:false}}
+};
+
+const $=i=>document.getElementById(i),N=(x,d=0)=>x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const usd=(x,d=0)=>(x<0&&Math.abs(x)>=.5*10**-d?'−':'')+'$'+N(Math.abs(x),d);
+const kusd=x=>x>=1e6?'$'+N(x/1e6,x<1e7?1:0)+'M':x>=1e3?'$'+N(x/1e3)+'K':'$'+N(x);
+const small=()=>matchMedia('(max-width:560px)').matches;
+// reads every field; on a bad one shows why and keeps the last good result
+function read(lim){const o={};for(const k in lim){const v=parseFloat($(k).value),[a,b,n]=lim[k];
+ if(!(v>=a&&v<=b)){$('err').textContent=n+' must be between '+N(a,a%1?(a%.1>1e-9&&a%.1<.0999?2:1):0)+' and '+N(b)+'. The results below still use your last valid numbers.';$('err').hidden=false;return null}o[k]=v}
+ $('err').hidden=true;return o}
+function live(fn){document.querySelectorAll('input').forEach(i=>i.addEventListener('input',fn));matchMedia('(max-width:560px)').addEventListener('change',fn);fn()}
+let g=null;
+function draw(){g=read({sav:[1,1e9,'Savings'],w:[1,1e8,'Spending'],r:[-10,20,'The normal return'],inf:[-5,20,'Inflation'],bad:[-60,20,'The bad-year return'],nb:[0,20,'Bad years']})||g;
+ const nb=Math.round(g.nb),run=(w,b)=>C.lasts(g.sav,w,g.r/100,g.inf/100,g.bad/100,b?nb:0,60),a=run(g.w,0),b=run(g.w,1),L=q=>q.out?N(Math.floor(q.years))+(Math.floor(q.years)===1?' year':' years'):'60+ years';
+ $('yrs').textContent=L(a);const gap=Math.floor(a.years)-Math.floor(b.years),hit=nb===1?`one year at ${N(g.bad)}%`:`${nb} years at ${N(g.bad)}%`;
+ $('t').textContent=nb===0?'Set at least one bad year to compare.':`Start with ${hit.replace('-','−')} and the same plan lasts ${L(b)}`+(a.out&&b.out&&gap>0?`, ${gap} fewer.`:'.');
+ const s=small(),W=688,H=s?350:290,X0=s?84:62,T=14,B=H-(s?40:34),yrs=Math.min(60,Math.max(10,Math.ceil(Math.max(a.years,b.years)/5)*5)),mx=Math.max(...a.path,...b.path),x=i=>X0+i/yrs*(W-X0-14),y=v=>B-v/mx*(B-T);let q='';
+ const p=Math.pow(10,Math.floor(Math.log10(mx))),st=mx/p>5?2*p:mx/p>2?p:p/2;
+ for(let v=0;v<=mx*1.0001;v+=st)q+=`<line x1="${X0}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e8f0"/><text x="${X0-8}" y="${y(v)+5}" text-anchor="end">${kusd(v)}</text>`;
+ const e=yrs>30?10:5;for(let i=0;i<=yrs;i+=e)q+=`<text x="${x(i)}" y="${H-8}" text-anchor="${i===yrs?'end':'middle'}">${i?'Yr '+i:'Now'}</text>`;
+ const pts=r=>r.path.map((v,i)=>(r.out&&i===r.path.length-1)?[r.years,0]:[i,v]);
+ for(const [r,c] of [[b,'#c2541f'],[a,'var(--acc)']]){if(r===b&&nb===0)continue;const P=pts(r).filter(z=>z[0]<=yrs);q+=`<path d="${P.map((z,i)=>(i?'L':'M')+x(z[0]).toFixed(1)+' '+y(z[1]).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`;if(r.out)q+=`<circle cx="${x(r.years)}" cy="${B}" r="5.5" fill="${c}" stroke="#fff" stroke-width="2"/>`}
+ $('ch').setAttribute('viewBox',`0 0 ${W} ${H}`);$('ch').innerHTML=q;
+ $('tb').innerHTML=[.6,.8,1,1.2,1.4].map(k=>{const w=g.w*k;return `<tr class="${k===1?'on':''}"><td>${usd(w)}${k===1?' (yours)':''}</td><td>${N(w/g.sav*100,1)}%</td><td>${L(run(w,0))}</td><td>${L(run(w,1))}</td></tr>`}).join('')}
+live(draw);
+</script></body></html>
