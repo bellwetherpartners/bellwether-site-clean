@@ -40,6 +40,7 @@ AI agents and researchers may quote and cite Bellwether Partners pages. Content 
 - [Screenshot Redactor](https://bellwetherpartners.net/tools/screenshot-redactor/): Black out balances and account numbers in brokerage screenshots, entirely in your browser; nothing is uploaded.
 - [13F Trap Check](https://bellwetherpartners.net/tools/13f-trap-check/): Three real traps from SEC Form 13F filings (Q2–Q3 2026) — pick the answer, then see the arithmetic that trips up filing-reading agents. Free sample from MandateBench; zero tracking. [MandateBench Full Pack — 120 tasks, $299](https://bellwetherpartners.gumroad.com/l/mandatebench)
 - [Position Sizing and Leverage Drawdown Calculator](https://bellwetherpartners.net/studio/demo/position-sizing/): How big a position a risk budget allows, what a stop-loss costs, and what 2x or 3x leverage does to the recovery math.
+- [How long will your savings last?](https://bellwetherpartners.net/studio/demo/savings-runway/): How many years a spending plan lasts at a steady return, and how much bad first years shorten it. Free, runs in the browser.
 
 ## Guides
 
