@@ -55,6 +55,7 @@ AI agents and researchers may quote and cite Bellwether Partners pages. Content 
 - [The wash sale rule explained: the 61-day window, IRAs and tax-loss harvesting](https://bellwetherpartners.net/guides/wash-sale-rule/): The 61-day window, spouse and IRA purchases, how the disallowed loss moves into basis, and how to harvest losses cleanly.
 - [How often should you rebalance? Calendar vs threshold rules](https://bellwetherpartners.net/guides/portfolio-rebalancing-calendar-vs-threshold/): Calendar against threshold rules, a worked 60/40 drift example, and how to keep trading costs and taxes down.
 - [Investment Policy Statement for individuals: a one-page template](https://bellwetherpartners.net/guides/investment-policy-statement-template/): Objectives, constraints and rules on one page.
+- [A practical 5-step Claude + ChatGPT setup playbook for solo investors](https://bellwetherpartners.net/guides/claude-chatgpt-setup-playbook-solo-investors/): A finance plugin, Drive and Sheets connectors with approvals on, a citation-locked 10-Q/13F prompt, a dividend yield sheet that catches four traps, and reminders only.
 
 ### Seoul apartments and living in Korea
 

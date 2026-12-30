@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A 5-step Claude + ChatGPT setup playbook for solo investors (Dec 2026) | Bellwether Partners</title><meta name="description" content="A practical five-step setup for solo investors: a finance plugin in Claude, Google Drive and Sheets connectors with approvals on, a citation-locked prompt for 10-Q and 13F audits, a dividend yield sheet that catches four traps, and Claude Duet for reminders only."><link rel="canonical" href="https://bellwetherpartners.net/guides/claude-chatgpt-setup-playbook-solo-investors/">
+<meta property="og:title" content="A 5-step Claude + ChatGPT setup playbook for solo investors (Dec 2026) | Bellwether Partners"><meta property="og:description" content="A practical five-step setup for solo investors: a finance plugin in Claude, Google Drive and Sheets connectors with approvals on, a citation-locked prompt for 10-Q and 13F audits, a dividend yield sheet that catches four traps, and Claude Duet for reminders only."><meta property="og:type" content="article"><meta property="og:url" content="https://bellwetherpartners.net/guides/claude-chatgpt-setup-playbook-solo-investors/"><meta property="og:image" content="https://bellwetherpartners.net/og.png"><meta property="og:site_name" content="Bellwether Partners">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Bellwether_Ptnr"><link rel="icon" href="https://bellwetherpartners.net/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="https://bellwetherpartners.net/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A practical 5-step Claude + ChatGPT setup playbook for solo investors", "description": "A practical five-step setup for solo investors: a finance plugin in Claude, Google Drive and Sheets connectors with approvals on, a citation-locked prompt for 10-Q and 13F audits, a dividend yield sheet that catches four traps, and Claude Duet for reminders only.", "author": {"@type": "Organization", "name": "Bellwether Partners"}, "publisher": {"@type": "Organization", "name": "Bellwether Partners"}, "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://bellwetherpartners.net/guides/claude-chatgpt-setup-playbook-solo-investors/", "image": "https://bellwetherpartners.net/og.png", "articleSection": "US stocks"}</script>
+<style>
+.prompt-box{background:rgba(248,245,238,.04);border:1px solid var(--line-2);border-left:3px solid var(--gold);border-radius:10px;padding:16px 18px;margin:14px 0 18px;font:500 14px/1.65 var(--mono);color:var(--ivory);white-space:pre-wrap;overflow-x:auto}
+.step-do{background:rgba(200,168,94,.07);border:1px solid rgba(200,168,94,.3);border-radius:10px;padding:12px 16px;margin:14px 0 4px}
+.step-do p{margin:0;font-size:16.5px;line-height:1.6}
+.step-meta{font:500 12px/1.5 var(--mono);letter-spacing:.06em;color:var(--mute);margin:0 0 18px}
+article table.glance td{font-size:14.5px}
+@media(max-width:640px){.prompt-box{font-size:12.5px}.step-do p{font-size:15.5px}article table.glance td,article table.glance th{padding:9px 5px}article table.glance td{font-size:13.5px}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="https://bellwetherpartners.net/">Bellwether <span>Partners</span></a>
+<nav class="main"><a href="https://bellwetherpartners.net/guides/">Research</a><a href="https://bellwetherpartners.net/tools/">Tools</a><a class="hide-m" href="https://bellwetherpartners.net/tools/desk-stack/">Desk Stack</a><a class="hide-m" href="https://bellwetherpartners.net/notes/">Notes</a><a href="https://bellwetherpartners.net/shop/">Shop</a><a class="hide-m" href="https://bellwetherpartners.substack.com">Newsletter</a><a class="hide-m" href="https://bellwetherpartners.net/arbiter/">Arbiter</a></nav></div></header>
+<div class="wrap narrow"><div class="crumb"><a href="https://bellwetherpartners.net/">Home</a> › <a href="https://bellwetherpartners.net/guides/">Guides</a> › US stocks</div>
+<article><span class="tag">US stocks</span><h1>A practical 5-step Claude + ChatGPT setup playbook for solo investors</h1>
+<p class="step-meta">Bellwether Partners · New York, New York · Published December 30, 2026 · Education only — not investment advice.</p>
+<p><strong>Zero hype rule:</strong> no hours-saved or money-made claim below. Time your own run before and after; that log is the only ROI number worth trusting.</p>
+<p>This is a setup, not a sales pitch: five steps, each anchored to what the vendor's own documentation said on December 30, 2026. Every step ends with one small action. Where a feature is limited to a plan or a region, the limit is stated. Where a tool is built for institutional desks, it is named as such — solo investors get the EDGAR source instead.</p>
+<div style="overflow-x:auto"><table class="glance">
+<thead><tr><th>#</th><th>Step</th><th>Where</th><th>The one move</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Add a finance plugin</td><td>Claude</td><td>Customize → Plugins → Discover → Add</td></tr>
+<tr><td>2</td><td>Connect Drive and Sheets, approvals on</td><td>Claude + ChatGPT</td><td>One folder only: “Filings Inbox”</td></tr>
+<tr><td>3</td><td>Audit a 10-Q or 13F with a citation-locked prompt</td><td>Claude + ChatGPT, then EDGAR</td><td>Spot-check 3 numbers yourself</td></tr>
+<tr><td>4</td><td>Kill hallucinated dividend yields</td><td>Google Sheets</td><td>Four input cells; the formula does the rest</td></tr>
+<tr><td>5</td><td>Reminders, not decisions</td><td>Claude Duet</td><td>Never auto-send, auto-buy or auto-post</td></tr>
+</tbody>
+</table></div>
+
+<h2>Step 1 — Claude: add a finance plugin</h2>
+<p>Claude plugins bundle skills, connectors and sub-agents into a single package; the library has a finance category, and Anthropic curates marketplaces including Financial Services (<a href="https://support.claude.com/en/articles/13837440-use-plugins-in-claude">support.claude.com, “Use plugins in Claude”</a>). Sub-agents run in Cowork and Claude Code, not in chat.</p>
+<p>Since December 16, 2026 (beta), you can sign up for or sign in to supported plugins with your Claude account — one less login. It is for account creation and login only (<a href="https://claude.com/changelog/sign-in-with-claude-is-now-available">claude.com/changelog</a>). Plugins added on web or Desktop sync to Claude Code (v2.1.273 or later) under the same account.</p>
+<div class="step-do"><p><strong>Do:</strong> Customize → Plugins → Discover → Add → type “/” to see its skills. Keep connector permissions on “Always ask” for anything that writes.</p></div>
+
+<h2>Step 2 — Connect Drive and Sheets in both, with approvals on</h2>
+<p><strong>Claude:</strong> Gmail, Calendar and Drive connectors, plus separate Docs, Sheets and Slides connectors that can edit live beside the chat. By default, outside Auto mode, each action needs your explicit approval; in Auto mode, actions can run without asking, and the safety check can miss risky ones (<a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">support.claude.com, “Use Google Workspace connectors”</a>).</p>
+<p>Claude for Google Workspace (beta; Pro, Max, Ultra, Team, Enterprise; not Free) is the reverse: a sidebar inside the open Doc, Sheet or Slides file that reads and edits that file. It cannot see your other Drive files unless you turn on a connector. Your Google admin may need to allow the add-on (<a href="https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides">support.claude.com, “Use Claude in Google Docs, Sheets, and Slides”</a>).</p>
+<p><strong>ChatGPT:</strong> Plugins or Apps → Google Drive → connect, then grant read access only unless you want it to create or edit files; availability depends on your plan and workspace settings (<a href="https://help.openai.com/articles/10929079">help.openai.com, “Google Drive app and setup in ChatGPT”</a>). ChatGPT for Google Sheets is a sidebar in the sheet, available on Free, Go, Plus and Pro (limited usage on Free and Go). OpenAI's own warning: it is not a financial advisor, verify the outputs (<a href="https://help.openai.com/articles/20001063-chatgpt-for-excel-and-google-sheets">help.openai.com, “ChatGPT for Excel and Google Sheets”</a>).</p>
+<div class="step-do"><p><strong>Do:</strong> one folder only, e.g. “Filings Inbox.” Put the 10-Q or 13F PDF or the EDGAR link there. Nothing else. Approvals stay on.</p></div>
+
+<h2>Step 3 — Audit a 10-Q or 13F with a citation-locked prompt</h2>
+<p>Institutional teams on <a href="https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services">ChatGPT for Financial Services</a> (an Enterprise-based plan) get selected SEC-filings coverage; solo investors will not have it, so EDGAR stays the source. A 13F is due within 45 days after each calendar quarter ends (<a href="https://www.law.cornell.edu/cfr/text/17/240.13f-1">17 CFR 240.13f-1</a>): a lagged snapshot, never a live position.</p>
+<p>Copy-paste prompt (Claude extracts, ChatGPT recomputes in Sheets):</p>
+<pre class="prompt-box">Use only the filing in Filings Inbox. Return: (1) form type, period of report, filing date, accession number; (2) every number with page or section cite; (3) anything you cannot find, write NOT IN FILING — do not estimate. For 13F: report date vs filing date, top 10 by value, and flag puts and calls. For 10-Q: revenue, operating cash flow, debt due within 12 months, share count change vs prior quarter.</pre>
+<p><strong>Then open EDGAR yourself and spot-check 3 numbers. One mismatch = discard the whole output, not just that cell.</strong></p>
+<div class="cta"><span class="tag">Free tool</span><h3>13F Trap Check</h3><p>Three real Form 13F filing traps — count issuers, not lines; weight up is not “bought”; thousands, or dollars? Read the filing line, pick your answer, then see the arithmetic. No sign-up, runs in your browser.</p><a class="btn dark" href="https://bellwetherpartners.net/tools/13f-trap-check/">Open 13F Trap Check</a></div>
+
+<h2>Step 4 — Kill hallucinated dividend yields in the sheet, not the chat</h2>
+<p>Dividend yield = annual dividend per share ÷ price per share. Never accept a yield from chat memory. In Sheets, four input cells only: declared dividend per share (from the company's own declaration), frequency, price, price date. The formula does the rest.</p>
+<p>Traps the formula catches:</p>
+<ul>
+<li>an old quarterly dividend times 4 after a cut was already declared;</li>
+<li>a special dividend treated as recurring;</li>
+<li>a yield on last month's price;</li>
+<li>a pre-split dividend on a post-split price.</li>
+</ul>
+<div class="step-do"><p><strong>Do:</strong> if any input cell has no source and date next to it, the yield cell stays blank.</p></div>
+
+<h2>Step 5 — Claude Duet for reminders, humans for decisions</h2>
+<p>Claude Duet left research preview on December 10, 2026 (Pro, Max, Ultra, Team; not in the EEA, UK or Switzerland). It is built to check with you before important actions such as sending email or purchases, but it does not always ask — for example when it runs a task you scheduled (<a href="https://claude.com/changelog/claude-duet-out-of-research-preview">claude.com/changelog</a>).</p>
+<div class="step-do"><p><strong>Do:</strong> use it to remind you when a new 10-Q or 13F lands in Filings Inbox and to draft the Step 3 prompt. <strong>Never:</strong> auto-send, auto-buy, auto-post. Keep the approval gate.</p></div>
+
+<!-- #ad — Simply Wall St live offer (Duet re-read 2026-12-30 09:30 KST; prices $78.84 / $154.80; ends Jan 4, 2027 11:59 PM PST).
+     PUBLISH-TIME KILL RULE: publish this block only if, at publish time, Simply Wall St's plans page (reached through our link) still shows the offer badge and these prices. If the badge is gone or the prices differ, delete the whole <aside> block. Never print a countdown number ("6 days") — it goes stale the next day. -->
+<aside class="sws-strip" aria-label="Simply Wall St offer (#ad)">
+<div class="sws-strip-b">
+<span class="sws-strip-k">#ad · Simply Wall St · Year-end offer · Ends January 4, 2027 · Paid link</span>
+<p><strong>Simply Wall St's plans page currently shows Premium at $78.84 billed annually for the first year (struck-through $10.95 a month) and Unlimited at $154.80 for the first year (struck-through $21.50 a month), with a 14-day full refund.</strong> The offer badge says it expires soon; per our shop page the offer ends January 4, 2027 (11:59 PM PST / January 5, 2:59 AM ET). Check the price on their page before you pay. We may earn a commission at no extra cost to you: <a href="https://bellwetherpartners.net/shop/">bellwetherpartners.net/shop</a>.</p>
+<small>Ad — affiliate link. Price and trial terms are set by Simply Wall St; verify at checkout. Education only — not investment advice.</small>
+</div>
+<a class="sws-strip-a" href="https://goto.simplywall.st/m4AEB1?u=https%3A%2F%2Fsimplywall.st%2Fplans%3Fannual%3Dtrue" rel="sponsored nofollow noopener noreferrer" data-sws-slot="sws-strip">See the plans →</a>
+</aside>
+
+<h2>Sources</h2>
+<p>All links read December 30, 2026 (KST). Vendor pages change; check the linked page before relying on a setting name or a plan limit.</p>
+<ul>
+<li>Anthropic — <a href="https://support.claude.com/en/articles/13837440-use-plugins-in-claude">“Use plugins in Claude”</a> (support.claude.com)</li>
+<li>Anthropic — <a href="https://claude.com/changelog/sign-in-with-claude-is-now-available">“Sign in with Claude is now available”</a> (Dec 16, 2026)</li>
+<li>Anthropic — <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">“Use Google Workspace connectors”</a></li>
+<li>Anthropic — <a href="https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides">“Use Claude in Google Docs, Sheets, and Slides”</a></li>
+<li>Anthropic — <a href="https://claude.com/changelog/claude-duet-out-of-research-preview">“Claude Duet out of research preview”</a> (Dec 10, 2026)</li>
+<li>OpenAI Help Center — <a href="https://help.openai.com/articles/10929079">“Google Drive app and setup in ChatGPT”</a></li>
+<li>OpenAI Help Center — <a href="https://help.openai.com/articles/20001063-chatgpt-for-excel-and-google-sheets">“ChatGPT for Excel and Google Sheets”</a></li>
+<li>OpenAI Help Center — <a href="https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services">“ChatGPT for Financial Services”</a></li>
+<li>Cornell LII — <a href="https://www.law.cornell.edu/cfr/text/17/240.13f-1">17 CFR 240.13f-1</a> (Form 13F, 45 days after quarter end)</li>
+<li>Simply Wall St — <a href="https://simplywall.st/plans">plans page</a> (offer terms; prices as shown in USD on December 30, 2026)</li>
+<li>Bellwether Partners — <a href="https://bellwetherpartners.net/tools/13f-trap-check/">13F Trap Check</a> (free tool)</li>
+</ul>
+
+<h2>Verification notes</h2>
+<p>Where a vendor page shows no “updated” date, no date is claimed here. Plan and region limits are stated as the vendor pages state them: Claude Duet is not in the EEA, UK or Switzerland; Claude for Google Workspace is not on the Free plan; ChatGPT for Financial Services is a separate Enterprise-based plan, not a feature of a solo plan. Feature names, menus and plan limits change — if your screen differs from the text, trust the linked page and your own account.</p>
+
+<p class="disc">Bellwether Partners is an independent financial publication. Education only. Not investment, tax, legal or real-estate advice, and not a recommendation to buy or sell any security or property. Bellwether Partners is not a registered investment adviser, broker or real-estate agent. Ad — some links on this site are affiliate links: Bellwether Partners may earn a commission if you sign up or buy through them, at no extra cost to you. <a href="https://bellwetherpartners.net/disclosure/">Disclosures</a>.</p></article></div>
+<div class="wrap"><div class="related"><h2>More in US stocks</h2><div class="grid"><a class="card" href="https://bellwetherpartners.net/guides/citadel-13f/"><span class="tag">US stocks</span><h3>Citadel 13F: why $899.6 billion is not $899.6 billion of stock</h3><p>79.7% of the reported value is options. The top five by CUSIP, and why other sites show different figures.</p></a><a class="card" href="https://bellwetherpartners.net/guides/pershing-square-13f/"><span class="tag">US stocks</span><h3>Pershing Square 13F: the holdings moved to a new SEC filer number</h3><p>Bill Ackman&#x27;s holdings are now filed under CIK 2026053. The Q3 2026 book, and a June amendment that is easy to miss.</p></a><a class="card" href="https://bellwetherpartners.net/guides/berkshire-hathaway-13f/"><span class="tag">US stocks</span><h3>Berkshire Hathaway 13F: Q3 2026 holdings, and the February 2027 filing</h3><p>Top five holdings, what changed by share count, and when the Q4 2026 filing is due.</p></a></div></div></div>
+<div class="wrap" id="guide-product"><section style="padding-top:0"><span class="eyebrow">From the Desk</span><div class="grid"><a class="card" style="border:1px solid #C8A85E" href="https://bellwetherpartners.gumroad.com/l/rulebook-check-lite?utm_source=site&utm_medium=guide&utm_campaign=ai-investor-playbook" rel="noopener"><span class="tag">Free · US stocks</span><h3>Free Rulebook Starter</h3><p>Four chapters of the Rulebook plus a worksheet: the rules that stop the most expensive mistakes.</p><div class="price">$0 →</div></a></div></section></div>
+<div class="band"><div class="wrap narrow"><h2>Get the Bellwether Partners letter</h2><p>One plain-English note a week on Seoul apartments and US stocks. Free.</p>
+<form class="subscribe" action="https://bellwetherpartners.substack.com/subscribe" method="get" target="_blank"><input type="email" name="email" placeholder="you@example.com" required aria-label="Email"><button class="btn" type="submit" style="border:0;cursor:pointer">Subscribe free</button></form></div></div>
+<div class="foot"><div class="wrap"><p class="serif" style="font-size:20px;color:#F8F5EE;margin:0">Bellwether Partners</p>
+<p>Bellwether Partners · New York, New York. Independent financial publication on US equities, with Seoul real estate as a comparison case. Sourced, dated, education only.</p>
+<p><a href="https://bellwetherpartners.net/guides/">Guides</a> · <a href="https://bellwetherpartners.net/tools/">Free tools</a> · <a href="https://bellwetherpartners.net/tools/desk-stack/">Desk Stack</a> · <a href="https://bellwetherpartners.net/shop/">Shop</a> · <a href="https://mandatebench.com/">MandateBench</a> · <a href="https://bellwetherpartners.net/studio/">Studio</a> · <a href="https://bellwetherpartners.net/arbiter/">Arbiter</a> · <a href="https://bellwetherpartners.net/about/">About</a></p>
+<p>Official channels: <a href="https://bellwetherpartners.substack.com">Substack</a> · <a href="https://www.youtube.com/@BellwetherPartners">YouTube</a> · <a href="https://x.com/Bellwether_Ptnr">X</a> · <a href="https://www.threads.com/@bellwether_partners">Threads</a> · <a href="https://www.instagram.com/bellwether_partners/">Instagram</a> · <a href="https://www.instagram.com/bellwether_arbiter_elegantiae/">Arbiter on Instagram</a> · <a href="https://bellwetherpartners.gumroad.com">Gumroad</a></p>
+<p>Education only. Not investment, tax, legal or real-estate advice, and not a recommendation to buy or sell any security or property. Bellwether Partners is not a registered investment adviser, broker or real-estate agent. Ad — some links on this site are affiliate links: Bellwether Partners may earn a commission if you sign up or buy through them, at no extra cost to you. <a href="https://bellwetherpartners.net/disclosure/">Disclosures</a> · <a href="https://bellwetherpartners.net/privacy/">Privacy</a> · <a href="https://bellwetherpartners.net/terms/">Terms</a>.</p><p>© 2026 Bellwether Partners</p></div></div><script data-goatcounter="https://bellwetherpartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script defer src="https://bellwetherpartners.net/sws-track.js"></script></body></html>
