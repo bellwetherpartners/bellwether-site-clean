@@ -259,6 +259,67 @@
         "https://www.stockrover.com/bellwetherpartners-plans"
       ],
       "url": "https://bellwetherpartners.net/shop/#stock-rover"
+    },
+    {
+      "id": "tradingview",
+      "partner": "TradingView",
+      "affiliate": true,
+      "category": "Charting",
+      "disclosure": "Bellwether Partners is an affiliate of TradingView and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Charts, indicators, watchlists and alerts — the platform behind our RSI and 200-day research and the Leverage Decay Lab.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://www.tradingview.com/?aff_id=1178074&aff_sub=site-shop&source=bellwether_shop_tools",
+      "url": "https://bellwetherpartners.net/shop/"
+    },
+    {
+      "id": "stockanalysis-pro",
+      "partner": "StockAnalysis Pro",
+      "affiliate": true,
+      "category": "Stock research & screener",
+      "disclosure": "Bellwether Partners is an affiliate of StockAnalysis and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Financial statements, ratios, valuation multiples and stock screeners for US and global equities.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://stockanalysis.com/pro/?ref=bellwetherpartners",
+      "url": "https://bellwetherpartners.net/shop/"
+    },
+    {
+      "id": "coinledger",
+      "partner": "CoinLedger",
+      "affiliate": true,
+      "category": "Crypto tax",
+      "disclosure": "Bellwether Partners is an affiliate of CoinLedger and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Crypto tax software: import exchanges and wallets, preview your full report for free, then download ready-to-file tax forms.",
+      "reader_offer": "10% off with coupon code CRYPTOTAX10",
+      "coupon_code": "CRYPTOTAX10",
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://coinledger.io?fpr=rzlviu",
+      "url": "https://bellwetherpartners.net/shop/"
+    },
+    {
+      "id": "tradervue",
+      "partner": "Tradervue",
+      "affiliate": true,
+      "category": "Trading journal",
+      "disclosure": "Bellwether Partners is an affiliate of Tradervue and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Trading journal and analytics: import trades from your broker, tag setups and review win rate, P&L and risk.",
+      "reader_offer": null,
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://www.tradervue.com?fpr=bellwether-b71934",
+      "url": "https://bellwetherpartners.net/shop/"
+    },
+    {
+      "id": "tradersync",
+      "partner": "TraderSync",
+      "affiliate": true,
+      "category": "Trading journal",
+      "disclosure": "Bellwether Partners is an affiliate of TraderSync and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "AI trading journal: import trades from 700+ brokers, review reports by setup and time, with market replay and an AI coach.",
+      "reader_offer": "7-day free trial on paid plans",
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://tradersync.com?ref=bellwether-1d571c",
+      "url": "https://bellwetherpartners.net/shop/"
     }
   ],
   "products": [
