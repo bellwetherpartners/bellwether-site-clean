@@ -270,7 +270,7 @@
       "reader_offer": null,
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://www.tradingview.com/?aff_id=1178074&aff_sub=site-shop&source=bellwether_shop_tools",
-      "url": "https://bellwetherpartners.net/shop/"
+      "url": "https://bellwetherpartners.net/shop/#tradingview"
     },
     {
       "id": "stockanalysis-pro",
@@ -282,7 +282,7 @@
       "reader_offer": null,
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://stockanalysis.com/pro/?ref=bellwetherpartners",
-      "url": "https://bellwetherpartners.net/shop/"
+      "url": "https://bellwetherpartners.net/shop/#stockanalysis-pro"
     },
     {
       "id": "coinledger",
@@ -295,7 +295,7 @@
       "coupon_code": "CRYPTOTAX10",
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://coinledger.io?fpr=rzlviu",
-      "url": "https://bellwetherpartners.net/shop/"
+      "url": "https://bellwetherpartners.net/shop/#coinledger"
     },
     {
       "id": "tradervue",
@@ -307,7 +307,7 @@
       "reader_offer": null,
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://www.tradervue.com?fpr=bellwether-b71934",
-      "url": "https://bellwetherpartners.net/shop/"
+      "url": "https://bellwetherpartners.net/shop/#tradervue"
     },
     {
       "id": "tradersync",
@@ -319,7 +319,7 @@
       "reader_offer": "7-day free trial on paid plans",
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://tradersync.com?ref=bellwether-1d571c",
-      "url": "https://bellwetherpartners.net/shop/"
+      "url": "https://bellwetherpartners.net/shop/#tradersync"
     }
   ],
   "products": [
