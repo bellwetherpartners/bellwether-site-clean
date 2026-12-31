@@ -146,6 +146,7 @@ Static, read-only JSON for SEC Form 13F-HR holdings (Q3 2026: period 2026-09-30,
 
 - [13F API index](https://bellwetherpartners.net/api/v1/13f/index.json): Endpoint list, the six verified Q3 2026 managers (CIK, accession, reported value, top-1 / top-5 / top-10 share) and the limits of a 13F.
 - [Berkshire Hathaway — 13F-HR, Q3 2026](https://bellwetherpartners.net/api/v1/13f/berkshire-2026-q3.json): $304.2B reported value, 27 issuers, top 5 = 71.54% of the reported book. Each figure carries its SEC EDGAR filing URL.
+- [Stock Rover 13F watchlists — Q3 2026 (free download)](https://bellwetherpartners.net/data/stockrover/): Seven Stock Rover Watchlist 1.0 files built from the Q3 2026 Form 13F filings — one per fund (top five positions each) plus one combined 23-ticker list. #ad Affiliate link: https://www.stockrover.com/plans/free/register/?sa_author=bellwetherpartners — Bellwether Partners earns a commission if you subscribe through it. Education only — not investment advice.
 
 ## The Arbiter (luxury travel editorial)
 

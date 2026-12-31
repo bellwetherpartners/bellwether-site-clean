@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Pershing Square Top 5
+{"description":"The five largest positions Pershing Square Inc. reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026): its own stock 33.5%, Uber 7.6%, Amazon 6.9%, Microsoft 6.8%, Meta 6.7%. 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AMZN
+META
+MSFT
+PS
+UBER

@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Citadel Top 5
+{"description":"The five largest positions Citadel Advisors LLC reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026), ranked by CUSIP: SPDR S\u0026P 500 ETF 7.4%, Invesco QQQ 5.4%, Micron 3.7%, Meta 3.0%, NVIDIA 2.8%. About 80% of the reported value is options, valued at the underlying shares, so these are not stock picks. 13F filings are at least 45 days old. Not a recommendation."}
+Ticker
+META
+MU
+NVDA
+QQQ
+SPY

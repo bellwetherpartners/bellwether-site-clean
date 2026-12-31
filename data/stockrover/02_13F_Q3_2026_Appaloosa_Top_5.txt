@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Appaloosa Top 5
+{"description":"The five largest positions Appaloosa LP reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026): Micron 17.6%, Amazon 14.7%, Taiwan Semiconductor ADS 9.5%, SpaceX Class A 7.4%, Uber 6.6%. 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AMZN
+MU
+SPCX
+TSM
+UBER
