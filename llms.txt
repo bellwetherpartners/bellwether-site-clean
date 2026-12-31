@@ -57,6 +57,7 @@ AI agents and researchers may quote and cite Bellwether Partners pages. Content 
 - [How often should you rebalance? Calendar vs threshold rules](https://bellwetherpartners.net/guides/portfolio-rebalancing-calendar-vs-threshold/): Calendar against threshold rules, a worked 60/40 drift example, and how to keep trading costs and taxes down.
 - [Investment Policy Statement for individuals: a one-page template](https://bellwetherpartners.net/guides/investment-policy-statement-template/): Objectives, constraints and rules on one page.
 - [A practical 5-step Claude + ChatGPT setup playbook for solo investors](https://bellwetherpartners.net/guides/claude-chatgpt-setup-playbook-solo-investors/): A finance plugin, Drive and Sheets connectors with approvals on, a citation-locked 10-Q/13F prompt, a dividend yield sheet that catches four traps, and reminders only.
+- [Simply Wall St vs FAST Graphs vs Stock Rover: which stock research tool is worth paying for?](https://bellwetherpartners.net/guides/simply-wall-st-vs-fast-graphs-vs-stock-rover/): Side-by-side comparison: 2026 prices, free trials, discounts (Simply Wall St 40% off annual to Jan 4, 2027; FAST Graphs 25% off first payment with code AFFILIATE25, 7-day trial needing a card; Stock Rover 14-day Ultimate trial, no card), data depth and who each tool is for.
 
 ### Seoul apartments and living in Korea
 
