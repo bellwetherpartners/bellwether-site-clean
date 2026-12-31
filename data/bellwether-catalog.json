@@ -1,6 +1,6 @@
 {
   "schema": "bellwether-catalog/1.0",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-31",
   "publisher": {
     "name": "Bellwether Partners",
     "location": "New York, New York",
@@ -229,6 +229,36 @@
       "terms_checked": "2026-12-28",
       "affiliate_url": "https://www.digrin.com?fp_ref=bellwether-52e797",
       "url": "https://bellwetherpartners.net/shop/#digrin"
+    },
+    {
+      "id": "fast-graphs",
+      "partner": "FAST Graphs",
+      "affiliate": true,
+      "category": "Fundamental analysis",
+      "disclosure": "Bellwether Partners is an affiliate of FAST Graphs and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Fundamental analysis charts for long-term investors: earnings, cash flow, dividends and analyst estimates plotted against price, with a fair-value reference line, the FG Score and a built-in AI assistant (Charles) for portfolio review and screening.",
+      "reader_offer": "25% off with coupon code AFFILIATE25",
+      "coupon_code": "AFFILIATE25",
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://fastgraphs.com/?ref=bellwether",
+      "url": "https://bellwetherpartners.net/shop/#fast-graphs"
+    },
+    {
+      "id": "stock-rover",
+      "partner": "Stock Rover",
+      "affiliate": true,
+      "category": "Stock screener & portfolio",
+      "disclosure": "Bellwether Partners is an affiliate of Stock Rover and earns a commission if a reader subscribes through its links, at no extra cost to the reader.",
+      "summary": "Fundamental stock screener, research reports and portfolio analytics: 230+ ready-made screeners, 400+ metrics with five-year fundamentals on Premium (800+ metrics and 20-year fundamentals on Ultimate), and brokerage integration for US and Canadian accounts. A free account starts a 14-day trial of Stock Rover Ultimate — every screener, chart and portfolio tool, no credit card required.",
+      "reader_offer": "Free 14-day trial of Stock Rover Ultimate — no credit card required",
+      "terms_checked": "2026-12-31",
+      "affiliate_url": "https://www.stockrover.com/plans/free/register/?sa_author=bellwetherpartners",
+      "affiliate_urls": [
+        "https://www.stockrover.com/plans/free/register/?sa_author=bellwetherpartners",
+        "https://www.stockrover.com/bellwetherpartners",
+        "https://www.stockrover.com/bellwetherpartners-plans"
+      ],
+      "url": "https://bellwetherpartners.net/shop/#stock-rover"
     }
   ],
   "products": [

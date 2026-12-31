@@ -8,7 +8,7 @@ Bellwether Partners is not a registered investment adviser, broker, asset manage
 - Location: New York, New York
 - Website: https://bellwetherpartners.net/
 - Machine-readable catalog (JSON): https://bellwetherpartners.net/data/bellwether-catalog.json
-- Catalog date: 2026-12-28
+- Catalog date: 2026-12-31
 
 ## Citation policy
 
@@ -106,6 +106,8 @@ Disclosure: Bellwether Partners is an affiliate of the partners below and earns 
 - [Kavout — AI stock research and rankings](https://bellwetherpartners.net/shop/#kavout): AI research agents and a daily AI Stock Rank. Free tier: 10 research credits a month, covering US stocks and ETFs, crypto and forex. Paid plans add the full rankings, AI stock pickers built on Greenblatt, Lynch and Piotroski strategies, insider, Congress and guru trades, and 30+ global markets. Affiliate link: https://www.kavout.com/pricing-plans?fpr=bellwether-f977a9
 - [EmailOctopus — email marketing](https://bellwetherpartners.net/shop/#emailoctopus): Drag-and-drop newsletters, automations, signup forms, segmentation, reports and integrations. Free tier for up to 2,500 subscribers; no credit card required. Affiliate link: https://emailoctopus.com/?ref=bellwether
 - [Digrin — dividend portfolio tracker](https://bellwetherpartners.net/shop/#digrin): Dividend calendar, yield on cost, dividend growth, XIRR, performance vs SPY or any ETF, tax estimates, dividend screener, Trading212/Interactive Brokers sync and CSV import. Coupon DIGRIN20: 20% off (one-time discount). Affiliate link: https://www.digrin.com?fp_ref=bellwether-52e797
+- [FAST Graphs — fundamental analysis charts](https://bellwetherpartners.net/shop/#fast-graphs): Earnings, cash flow, dividends and analyst estimates plotted against price for long-term investors, with a fair-value reference line, the FG Score and a built-in AI assistant (Charles) for portfolio review and screening. Coupon AFFILIATE25: 25% off. Affiliate link: https://fastgraphs.com/?ref=bellwether
+- [Stock Rover — stock screener and portfolio analytics](https://bellwetherpartners.net/shop/#stock-rover): Fundamental stock screener, research reports and portfolio analytics — 230+ ready-made screeners, 400+ metrics with five-year fundamentals on Premium (800+ metrics and 20-year fundamentals on Ultimate), and brokerage integration for US and Canadian accounts. A free account starts a 14-day trial of Stock Rover Ultimate; no credit card required. Affiliate links: https://www.stockrover.com/plans/free/register/?sa_author=bellwetherpartners (start the free trial) · https://www.stockrover.com/bellwetherpartners · https://www.stockrover.com/bellwetherpartners-plans
 
 ## Shop: digital tools, workbooks and field guides
 
