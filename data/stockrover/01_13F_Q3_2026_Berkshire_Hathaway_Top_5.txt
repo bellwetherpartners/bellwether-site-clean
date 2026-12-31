@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Berkshire Hathaway Top 5
+{"description":"The five largest positions Berkshire Hathaway Inc. reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026). Ranked by issuer: Alphabet Class A and Class C count together (12.0%). 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AAPL
+AXP
+BAC
+GOOGL
+KO

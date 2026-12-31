@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Bridgewater Top 5
+{"description":"The five largest positions Bridgewater Associates, LP reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026), out of 974 lines: SPDR S\u0026P 500 ETF 11.3%, iShares Core S\u0026P 500 ETF 5.0%, NVIDIA 2.7%, Broadcom 2.0%, Lam Research 1.5%. 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AVGO
+IVV
+LRCX
+NVDA
+SPY

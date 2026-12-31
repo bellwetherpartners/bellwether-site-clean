@@ -1,0 +1,9 @@
+Stock Rover Watchlist 1.0
+13F Q3 2026: Duquesne Top 5
+{"description":"The five largest positions Duquesne Family Office LLC reported on Form 13F for the quarter ended Sep 30, 2026 (filed Nov 16, 2026), ranked by issuer with call options at the same issuer counted together: Natera 29.2%, Seagate 9.1%, Amazon 6.9%, Fox (Class A and B) 5.1%, Insmed 4.2%. 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AMZN
+FOXA
+INSM
+NTRA
+STX

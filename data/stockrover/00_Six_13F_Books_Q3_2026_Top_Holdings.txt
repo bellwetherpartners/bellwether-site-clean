@@ -1,0 +1,27 @@
+Stock Rover Watchlist 1.0
+Six 13F Books: Q3 2026 Top Holdings
+{"description":"The five largest positions each of six funds reported to the SEC on Form 13F for the quarter ended Sep 30, 2026: Berkshire Hathaway, Citadel Advisors, Pershing Square, Appaloosa, Duquesne Family Office and Bridgewater Associates. A name held by more than one fund appears once (23 unique tickers, 30 top-five slots). 13F filings are at least 45 days old and show only certain U.S.-listed long positions and options. Not a recommendation."}
+Ticker
+AAPL
+AMZN
+AVGO
+AXP
+BAC
+FOXA
+GOOGL
+INSM
+IVV
+KO
+LRCX
+META
+MSFT
+MU
+NTRA
+NVDA
+PS
+QQQ
+SPCX
+SPY
+STX
+TSM
+UBER
