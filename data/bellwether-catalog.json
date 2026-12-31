@@ -396,6 +396,27 @@
       ]
     },
     {
+      "id": "q4-2026-13f-pack",
+      "sku": "13f-conviction-pack-q4-2026",
+      "name": "The 13F Conviction Pack — Q4 2026 (pre-order waitlist)",
+      "price": 39.00,
+      "currency": "USD",
+      "price_type": "fixed",
+      "availability": "PreOrder",
+      "status": "pre-launch",
+      "url": "https://bellwetherpartners.net/products/q4-2026-13f-pack/",
+      "as_of": "2026-12-31",
+      "filing_deadline": "2027-02-16",
+      "delivery_date": "2027-02-18",
+      "summary": "Fifteen proposed SEC Form 13F-HR books for the quarter ending December 31, 2026, rebuilt into one Excel workbook with a concentration calculator and a 3-page guide. Pre-launch: not on sale yet — waitlist only. Q4 2026 Form 13F filings are due Tuesday, February 16, 2027; delivery on or before Thursday, February 18, 2027. Our own product; educational models only — not investment advice.",
+      "format": "XLSX (5-tab workbook) + PDF (3 pages) + free sample XLSX/CSV — delivered 2027-02-18",
+      "topics": [
+        "US stocks",
+        "13F",
+        "portfolio concentration"
+      ]
+    },
+    {
       "id": "bellwether-desk",
       "name": "Bellwether Desk",
       "price": 29,
