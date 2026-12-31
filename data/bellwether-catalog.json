@@ -320,6 +320,18 @@
       "terms_checked": "2026-12-31",
       "affiliate_url": "https://tradersync.com?ref=bellwether-1d571c",
       "url": "https://bellwetherpartners.net/shop/#tradersync"
+    },
+    {
+      "id": "rho",
+      "partner": "Rho",
+      "affiliate": true,
+      "category": "Business banking",
+      "disclosure": "Bellwether Partners is an affiliate of Rho and earns a commission if a reader opens an account through its links, at no extra cost to the reader. We are compensated by Rho.",
+      "summary": "Business banking built for startups and finance teams: business checking, corporate cards, accounts payable and treasury, in one platform. Rho is a fintech company, not a bank — banking services are provided by its partner banks, and accounts are subject to Rho's approval and terms.",
+      "reader_offer": null,
+      "terms_checked": "2027-01-01",
+      "affiliate_url": "https://www.rho.co/?ref=bellwether",
+      "url": "https://bellwetherpartners.net/shop/#rho"
     }
   ],
   "products": [
