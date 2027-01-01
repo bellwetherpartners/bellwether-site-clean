@@ -807,7 +807,7 @@
       "title": "David Tepper 13F: Appaloosa's Q3 2026 portfolio, and why Micron is No. 1",
       "url": "https://bellwetherpartners.net/guides/appaloosa-13f/",
       "category": "US stocks and rules-based investing",
-      "summary": "Micron 17.61%, Amazon 14.75%. Ten companies are 80.41% of a $7.56 billion filing with no options in it."
+      "summary": "Micron 17.61%, Amazon 14.75%. Ten holdings are 80.41% of a $7.56 billion filing with no options in it."
     },
     {
       "id": "duquesne-13f",
@@ -815,6 +815,13 @@
       "url": "https://bellwetherpartners.net/guides/duquesne-13f/",
       "category": "US stocks and rules-based investing",
       "summary": "Natera is 29.22% of the filing. The ten largest positions, and the 7.2% held as call options."
+    },
+    {
+      "id": "baupost-13f",
+      "title": "Baupost 13F: Seth Klarman's Q3 2026 holdings, and why the total looks like $5 million",
+      "url": "https://bellwetherpartners.net/guides/baupost-13f/",
+      "category": "US stocks and rules-based investing",
+      "summary": "The raw filing is in thousands of dollars, so $5.05 billion reads like $5 million. The ten largest holdings, and what changed by share count since June 30."
     },
     {
       "id": "pershing-square-13f",
