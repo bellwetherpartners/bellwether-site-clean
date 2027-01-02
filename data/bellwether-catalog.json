@@ -332,6 +332,18 @@
       "terms_checked": "2027-01-01",
       "affiliate_url": "https://www.rho.co/?ref=bellwether",
       "url": "https://bellwetherpartners.net/shop/#rho"
+    },
+    {
+      "id": "testfolio",
+      "partner": "Testfolio",
+      "affiliate": true,
+      "category": "Portfolio backtest",
+      "disclosure": "Bellwether Partners is an affiliate of Testfolio and earns a commission if a reader signs up through its links, at no extra cost to the reader.",
+      "summary": "Portfolio backtester for ETFs and asset allocation: backtest portfolios, compare asset allocations, model rebalancing and cashflows, and analyze historical risk and return.",
+      "reader_offer": "Coupon BELLWETHER: 10% off all payments in the first 3 months",
+      "terms_checked": "2027-01-02",
+      "affiliate_url": "https://testfol.io/?via=bellwether",
+      "url": "https://bellwetherpartners.net/shop/#testfolio"
     }
   ],
   "products": [
